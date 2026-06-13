@@ -42,14 +42,48 @@ class MeetingReviewUpdate(BaseModel):
 class GoogleAuthRequest(BaseModel):
     access_token: str
 
+class ChatMessage(BaseModel):
+    role: str
+    content: str
+
+class ChatRequest(BaseModel):
+    message: str
+    history: Optional[List[ChatMessage]] = []
+
+ADMIN_EMAILS = {"rohith.sharma@company.com", "anand.mahindra@company.com"}
+
+def resolve_user_from_profile(email: str, name: str, avatar_url: str):
+    employees = db.get_employees()
+    emp = next((e for e in employees if e["email"].lower() == email.lower()), None)
+    role = "Admin" if email.lower() in ADMIN_EMAILS else "User"
+    return {
+        "id": emp["id"] if emp else "U001",
+        "employee_id": emp["id"] if emp else None,
+        "name": name or (emp["name"] if emp else "User"),
+        "email": email,
+        "role": role,
+        "department": emp["department"] if emp else None,
+        "designation": emp["designation"] if emp else None,
+        "avatar_url": avatar_url,
+    }
+
+def get_current_employee_id():
+    return current_user.get("employee_id")
+
+def get_user_meetings(employee_id: str):
+    if not employee_id:
+        return []
+    return [
+        m for m in db.get_meetings()
+        if employee_id in m.get("attendees", []) or m.get("organizer") == employee_id
+    ]
+
 # Mock Auth state
-current_user = {
-    "id": "U001",
-    "name": "Rohith Sharma",
-    "email": "rohith.sharma@company.com",
-    "role": "Admin",
-    "avatar_url": "https://api.dicebear.com/7.x/adventurer/svg?seed=rohith"
-}
+current_user = resolve_user_from_profile(
+    "rohith.sharma@company.com",
+    "Rohith Sharma",
+    "https://api.dicebear.com/7.x/adventurer/svg?seed=rohith",
+)
 is_logged_in = True
 calendar_connected = True
 sync_status = "Synced"
@@ -76,13 +110,11 @@ def auth_google(req: GoogleAuthRequest):
             raise HTTPException(status_code=400, detail="Invalid Google access token")
         user_info = res.json()
         
-        current_user = {
-            "id": "U001",
-            "name": user_info.get("name", "Rohith Sharma"),
-            "email": user_info.get("email", "rohith.sharma@company.com"),
-            "role": "Admin",
-            "avatar_url": user_info.get("picture", "https://api.dicebear.com/7.x/adventurer/svg?seed=rohith")
-        }
+        current_user = resolve_user_from_profile(
+            user_info.get("email", "rohith.sharma@company.com"),
+            user_info.get("name", "Rohith Sharma"),
+            user_info.get("picture", "https://api.dicebear.com/7.x/adventurer/svg?seed=rohith"),
+        )
         is_logged_in = True
         calendar_connected = True
         return {"status": "success", "message": "User authenticated via Google OAuth", "user": current_user}
@@ -738,6 +770,113 @@ def get_insights():
         "insights": db.get_insights(),
         "applied": db.data.get('applied_insights', [])
     }
+
+# --- User-scoped routes ---
+@app.get("/users/me/time-allocation")
+def get_my_time_allocation():
+    if not is_logged_in:
+        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Not authenticated")
+
+    emp_id = get_current_employee_id()
+    if not emp_id:
+        raise HTTPException(status_code=404, detail="No employee profile linked to this account")
+
+    emp = db.get_employee(emp_id)
+    rate = emp["hourly_rate"] if emp else 0
+    my_meetings = get_user_meetings(emp_id)
+
+    project_alloc = {}
+    for m in my_meetings:
+        pid = m["ai_attribution"]["project_id"]
+        pname = m["ai_attribution"]["project_name"]
+        if pid not in project_alloc:
+            project_alloc[pid] = {
+                "project_id": pid,
+                "project_name": pname,
+                "hours": 0.0,
+                "meetings": 0,
+                "cost": 0.0,
+            }
+        project_alloc[pid]["hours"] += m["duration_hours"]
+        project_alloc[pid]["meetings"] += 1
+        project_alloc[pid]["cost"] += rate * m["duration_hours"]
+
+    by_project = sorted(project_alloc.values(), key=lambda x: x["hours"], reverse=True)
+    total_hours = round(sum(p["hours"] for p in by_project), 2)
+    total_cost = round(sum(p["cost"] for p in by_project), 2)
+
+    recent = sorted(my_meetings, key=lambda x: x["start_time"], reverse=True)[:8]
+    recent_events = [
+        {
+            "id": m["id"],
+            "title": m["title"],
+            "start_time": m["start_time"],
+            "duration_hours": m["duration_hours"],
+            "project_name": m["ai_attribution"]["project_name"],
+            "cost": round(rate * m["duration_hours"], 2),
+        }
+        for m in recent
+    ]
+
+    return {
+        "employee_id": emp_id,
+        "employee_name": emp["name"] if emp else current_user.get("name"),
+        "department": emp["department"] if emp else current_user.get("department"),
+        "total_hours": total_hours,
+        "total_meetings": len(my_meetings),
+        "total_cost": total_cost,
+        "by_project": by_project,
+        "recent_events": recent_events,
+    }
+
+@app.get("/users/me/events")
+def get_my_events():
+    if not is_logged_in:
+        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Not authenticated")
+
+    emp_id = get_current_employee_id()
+    if not emp_id:
+        raise HTTPException(status_code=404, detail="No employee profile linked to this account")
+
+    return get_user_meetings(emp_id)
+
+def build_chat_context():
+    metrics = db.get_metrics()
+    projects = db.get_projects()
+    emp_id = get_current_employee_id()
+    my_meetings = get_user_meetings(emp_id) if emp_id else []
+
+    top_projects = sorted(projects, key=lambda x: x["current_cost"], reverse=True)[:5]
+    project_lines = "\n".join(
+        f"- {p['name']}: spent INR {p['current_cost']:,} / budget INR {p['budget']:,} ({p['status']})"
+        for p in top_projects
+    )
+
+    user_lines = ""
+    if emp_id and my_meetings:
+        total_h = sum(m["duration_hours"] for m in my_meetings)
+        user_lines = f"\nCurrent user ({current_user.get('name')}): {len(my_meetings)} meetings, {total_h:.1f} total hours."
+
+    return f"""User: {current_user.get('name')} ({current_user.get('role')})
+Department: {current_user.get('department', 'N/A')}
+Total org meeting cost: INR {metrics.get('total_cost', 0):,}
+Attribution accuracy: {metrics.get('attribution_accuracy', 0)}%
+Budget overruns: {metrics.get('budget_overruns', 0)}
+Meetings needing review: {metrics.get('ambiguous_meetings_flagged', 0)}
+Top projects:
+{project_lines}{user_lines}"""
+
+@app.post("/chat")
+def chat_with_copilot(req: ChatRequest):
+    if not is_logged_in:
+        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Not authenticated")
+
+    from ai_service import chat_with_nemotron
+
+    context = build_chat_context()
+    history = [{"role": m.role, "content": m.content} for m in req.history]
+    reply = chat_with_nemotron(req.message, history, context)
+    return {"reply": reply}
 
 if __name__ == "__main__":
     import uvicorn

@@ -170,7 +170,7 @@
       "status": "Over Budget",
       "department": "AI/Data Science",
       "created_at": "2026-01-05T09:00:00Z",
-      "previous_cost": 44800.0,
+      "previous_cost": 48800.0,
       "insights": [
         "AI Cost Intelligence Engine is over budget: INR 34,800 spent against INR 30,000 allocated (116% utilization).",
         "Review high-cost and recurring meetings for AI Cost Intelligence Engine; reducing duration or attendee count can immediately reduce labor spend.",

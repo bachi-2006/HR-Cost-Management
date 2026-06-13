@@ -291,3 +291,43 @@ Respond ONLY with a raw JSON list of strings (no markdown, no backticks, no code
         return insights
 
 
+def chat_with_nemotron(message, history, context):
+    """
+    Conversational HR cost intelligence assistant using Nemotron.
+    """
+    history_text = ""
+    for msg in (history or [])[-6:]:
+        role = msg.get("role", "user")
+        content = msg.get("content", "")
+        history_text += f"{role.capitalize()}: {content}\n"
+
+    prompt = f"""You are CostIntel Copilot, an HR cost intelligence assistant for a workforce analytics platform.
+Answer concisely and professionally. Use INR for currency. Reference specific data when available.
+
+Organization context:
+{context}
+
+Conversation so far:
+{history_text}
+
+User: {message}
+
+Respond in 2-4 sentences. Be actionable and specific to the data provided. Do not use markdown formatting."""
+
+    try:
+        completion = client.chat.completions.create(
+            model="nvidia/llama-3.1-nemotron-nano-8b-v1",
+            messages=[{"role": "user", "content": prompt}],
+            temperature=0.4,
+            max_tokens=512,
+            timeout=3.0,
+        )
+        return completion.choices[0].message.content.strip()
+    except Exception as e:
+        print(f"Chat Error: {e}")
+        return (
+            "I'm having trouble connecting to Nemotron right now. "
+            "Based on available data, I recommend reviewing meetings flagged for human review "
+            "and checking projects that are over budget on the dashboard."
+        )
+

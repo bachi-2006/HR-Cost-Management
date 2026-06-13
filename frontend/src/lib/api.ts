@@ -81,6 +81,41 @@ export interface Anomaly {
   created_at: string;
 }
 
+export interface UserProfile {
+  id: string;
+  employee_id?: string;
+  name: string;
+  email: string;
+  role: string;
+  department?: string;
+  designation?: string;
+  avatar_url: string;
+}
+
+export interface TimeAllocation {
+  employee_id: string;
+  employee_name: string;
+  department: string;
+  total_hours: number;
+  total_meetings: number;
+  total_cost: number;
+  by_project: {
+    project_id: string;
+    project_name: string;
+    hours: number;
+    meetings: number;
+    cost: number;
+  }[];
+  recent_events: {
+    id: string;
+    title: string;
+    start_time: string;
+    duration_hours: number;
+    project_name: string;
+    cost: number;
+  }[];
+}
+
 export interface DashboardSummary {
   metrics: {
     total_cost: number;
@@ -124,7 +159,7 @@ async function apiFetch<T>(path: string, options?: RequestInit): Promise<T> {
 
 export const api = {
   // Auth
-  getMe: () => apiFetch<{ id: string; name: string; email: string; role: string; avatar_url: string }>('/auth/me'),
+  getMe: () => apiFetch<UserProfile>('/auth/me'),
   loginGoogle: (accessToken: string) => apiFetch<any>('/auth/google', { 
     method: 'POST',
     body: JSON.stringify({ access_token: accessToken })
@@ -200,5 +235,16 @@ export const api = {
   applyInsight: (insightText: string) => apiFetch<{ status: string; message: string; applied_insights: string[] }>('/insights/apply', {
     method: 'POST',
     body: JSON.stringify({ insight_text: insightText })
-  })
+  }),
+
+  // User-scoped
+  getMyTimeAllocation: () => apiFetch<TimeAllocation>('/users/me/time-allocation'),
+  getMyEvents: () => apiFetch<Meeting[]>('/users/me/events'),
+
+  // Chat (Nemotron)
+  sendChatMessage: (message: string, history: { role: string; content: string }[]) =>
+    apiFetch<{ reply: string }>('/chat', {
+      method: 'POST',
+      body: JSON.stringify({ message, history }),
+    }),
 };

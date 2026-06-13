@@ -1,347 +1,349 @@
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { Link } from 'react-router-dom';
 import { api } from '../lib/api';
+import Card from '../components/ui/Card';
+import MetricCard from '../components/ui/MetricCard';
 import {
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer,
-  LineChart, Line
+  LineChart, Line, PieChart, Pie, Cell,
 } from 'recharts';
 import {
   AlertTriangle,
   ArrowUpRight,
-  BrainCircuit,
   Briefcase,
   CalendarClock,
   CheckCircle2,
+  Clock,
   Coins,
-  Cpu,
-  Gauge,
   Percent,
-  ShieldCheck,
   TrendingUp,
-  Users
 } from 'lucide-react';
 
+const CHART_COLORS = ['#3b82f6', '#6366f1', '#8b5cf6', '#a855f7', '#06b6d4', '#14b8a6'];
+
 export default function Dashboard() {
+  const queryClient = useQueryClient();
+
+  const { data: user } = useQuery({ queryKey: ['userMe'], queryFn: api.getMe });
   const { data: summary, isLoading: isSummaryLoading } = useQuery({
     queryKey: ['dashboardSummary'],
     queryFn: api.getDashboardSummary,
   });
-
   const { data: trends, isLoading: isTrendsLoading } = useQuery({
     queryKey: ['trends'],
     queryFn: api.getTrends,
   });
-
+  const { data: timeAlloc, isLoading: isTimeLoading } = useQuery({
+    queryKey: ['myTimeAllocation'],
+    queryFn: api.getMyTimeAllocation,
+  });
   const { data: insights, isLoading: isInsightsLoading } = useQuery({
     queryKey: ['insights'],
     queryFn: api.getInsights,
   });
 
-  const queryClient = useQueryClient();
-
   const applyInsightMutation = useMutation({
     mutationFn: (text: string) => api.applyInsight(text),
     onSuccess: (data) => {
       queryClient.invalidateQueries();
-      alert(data.message || 'Recommendation applied successfully!');
+      alert(data.message || 'Recommendation applied.');
     },
-    onError: (err: any) => {
-      alert('Failed to apply recommendation: ' + err.message);
-    }
+    onError: (err: Error) => alert('Failed: ' + err.message),
   });
 
-  if (isSummaryLoading || isTrendsLoading || isInsightsLoading) {
+  if (isSummaryLoading || isTrendsLoading || isTimeLoading || isInsightsLoading) {
     return (
       <div className="flex min-h-[60vh] items-center justify-center text-slate-400">
         <div className="flex flex-col items-center gap-3">
-          <div className="h-10 w-10 animate-spin rounded-full border-4 border-teal-300 border-t-transparent" />
-          <p className="text-xs font-semibold">Crunching workforce cost telemetry...</p>
+          <div className="h-8 w-8 animate-spin rounded-full border-2 border-blue-500 border-t-transparent" />
+          <p className="text-sm">Loading dashboard...</p>
         </div>
       </div>
     );
   }
 
-  const fmt = (val: number) => new Intl.NumberFormat('en-IN', {
-    style: 'currency',
-    currency: 'INR',
-    maximumFractionDigits: 0
-  }).format(val);
+  const fmt = (val: number) =>
+    new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(val);
 
   const metrics = summary?.metrics;
-  const totalCost = metrics?.total_cost || 0;
-  const accuracy = metrics?.attribution_accuracy || 0;
-  const overruns = metrics?.budget_overruns || 0;
-  const ambiguous = metrics?.ambiguous_meetings_flagged || 0;
-  const meetingCount = metrics?.total_meetings || 0;
-  const projectCount = metrics?.total_projects || 0;
   const topProjects = summary?.top_projects || [];
-  const highestProject = topProjects[0];
-  const maxDeptCost = Math.max(...(summary?.department_costs.map((dept) => dept.cost) || [1]));
+  const maxDeptCost = Math.max(...(summary?.department_costs.map((d) => d.cost) || [1]));
 
-  const stats = [
-    {
-      name: 'Attributed Labor Cost',
-      value: fmt(totalCost),
-      detail: `${meetingCount} meetings processed`,
-      icon: Coins,
-      accent: 'text-teal-300 bg-teal-300/10 border-teal-300/20',
-    },
-    {
-      name: 'AI Attribution Accuracy',
-      value: `${accuracy}%`,
-      detail: accuracy >= 85 ? 'Above hackathon success target' : 'Below target',
-      icon: Percent,
-      accent: 'text-emerald-300 bg-emerald-300/10 border-emerald-300/20',
-    },
-    {
-      name: 'Budget Risk Signals',
-      value: overruns,
-      detail: `${ambiguous} meetings need review`,
-      icon: AlertTriangle,
-      accent: 'text-amber-300 bg-amber-300/10 border-amber-300/20',
-    },
-    {
-      name: 'Active Portfolio',
-      value: projectCount,
-      detail: 'Projects with live cost attribution',
-      icon: Briefcase,
-      accent: 'text-sky-300 bg-sky-300/10 border-sky-300/20',
-    },
-  ];
+  const isAdmin = user?.role === 'Admin';
 
   return (
-    <div className="space-y-7">
-      <section className="surface-panel relative overflow-hidden rounded-[28px] p-7">
-        <div className="relative z-10 grid gap-7 lg:grid-cols-[1.45fr_0.9fr]">
-          <div>
-            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-teal-300/20 bg-teal-300/10 px-3 py-1.5 text-xs font-bold uppercase tracking-widest text-teal-200">
-              <Gauge className="h-4 w-4" />
-              Executive Control Room
-            </div>
-            <h2 className="max-w-3xl text-4xl font-extrabold leading-tight tracking-tight text-white">
-              Calendar activity converted into project-level cost intelligence.
-            </h2>
-            <p className="mt-3 max-w-2xl text-sm font-medium leading-6 text-slate-400">
-              Live spend attribution, confidence scoring, budget-risk detection, and review queues for workforce finance decisions.
-            </p>
+    <div className="space-y-6">
+      {/* Page header */}
+      <div>
+        <h1 className="text-2xl font-semibold text-white">
+          {isAdmin ? 'Organization Dashboard' : 'My Dashboard'}
+        </h1>
+        <p className="mt-1 text-sm text-slate-400">
+          {isAdmin
+            ? 'Workforce cost attribution, budget tracking, and AI insights.'
+            : `Welcome back, ${user?.name}. Here is your meeting time and cost allocation.`}
+        </p>
+      </div>
 
-            <div className="mt-7 grid gap-3 sm:grid-cols-3">
-              <Link to="/meetings?status=Needs Review" className="group rounded-2xl border border-amber-300/20 bg-amber-300/8 p-4 transition hover:bg-amber-300/12">
-                <div className="flex items-center justify-between">
-                  <CalendarClock className="h-5 w-5 text-amber-300" />
-                  <ArrowUpRight className="h-4 w-4 text-amber-200 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                </div>
-                <p className="mt-3 text-2xl font-extrabold text-white">{ambiguous}</p>
-                <p className="text-xs font-semibold text-amber-100/80">Human-review meetings</p>
-              </Link>
-              <Link to="/anomalies" className="group rounded-2xl border border-rose-300/20 bg-rose-300/8 p-4 transition hover:bg-rose-300/12">
-                <div className="flex items-center justify-between">
-                  <AlertTriangle className="h-5 w-5 text-rose-300" />
-                  <ArrowUpRight className="h-4 w-4 text-rose-200 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                </div>
-                <p className="mt-3 text-2xl font-extrabold text-white">{overruns}</p>
-                <p className="text-xs font-semibold text-rose-100/80">Over-budget projects</p>
-              </Link>
-              <Link to="/admin" className="group rounded-2xl border border-emerald-300/20 bg-emerald-300/8 p-4 transition hover:bg-emerald-300/12">
-                <div className="flex items-center justify-between">
-                  <ShieldCheck className="h-5 w-5 text-emerald-300" />
-                  <ArrowUpRight className="h-4 w-4 text-emerald-200 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                </div>
-                <p className="mt-3 text-2xl font-extrabold text-white">RBAC</p>
-                <p className="text-xs font-semibold text-emerald-100/80">Rate privacy active</p>
-              </Link>
-            </div>
-          </div>
-
-          <div className="rounded-3xl border border-slate-300/15 bg-slate-950/35 p-5">
-            <div className="flex items-center justify-between">
+      {/* User time allocation — personal view */}
+      {timeAlloc && (
+        <section className="grid grid-cols-1 gap-4 lg:grid-cols-3">
+          <Card className="lg:col-span-2" padding="lg">
+            <div className="mb-4 flex items-center justify-between">
               <div>
-                <p className="text-xs font-bold uppercase tracking-widest text-slate-500">Highest spend project</p>
-                <h3 className="mt-1 text-xl font-extrabold text-white">{highestProject?.name || 'No project data'}</h3>
+                <h2 className="text-base font-semibold text-white">My Time Allocation</h2>
+                <p className="text-xs text-slate-500">
+                  {timeAlloc.department} · {timeAlloc.total_meetings} meetings · {timeAlloc.total_hours}h total
+                </p>
               </div>
-              <div className="rounded-2xl border border-teal-300/20 bg-teal-300/10 p-3 text-teal-200">
-                <TrendingUp className="h-6 w-6" />
-              </div>
+              <Link to="/meetings" className="text-xs font-medium text-blue-400 hover:text-blue-300">
+                View all meetings
+              </Link>
             </div>
-            <div className="mt-6 space-y-4">
-              {topProjects.slice(0, 4).map((project) => {
-                const utilization = Math.min(140, (project.current_cost / Math.max(1, project.budget)) * 100);
-                return (
-                  <Link key={project.id} to={`/projects/${project.id}`} className="block rounded-2xl border border-white/5 bg-white/[0.03] p-4 transition hover:border-teal-300/25 hover:bg-white/[0.06]">
-                    <div className="flex items-center justify-between gap-4">
-                      <div className="min-w-0">
-                        <p className="truncate text-sm font-bold text-white">{project.name}</p>
-                        <p className="text-xs text-slate-500">{fmt(project.current_cost)} of {fmt(project.budget)}</p>
+
+            {timeAlloc.by_project.length > 0 ? (
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                {timeAlloc.by_project.slice(0, 6).map((proj) => {
+                  const pct = (proj.hours / Math.max(timeAlloc.total_hours, 1)) * 100;
+                  return (
+                    <div key={proj.project_id} className="rounded-lg border border-slate-800 bg-slate-800/30 p-3">
+                      <div className="flex items-start justify-between gap-2">
+                        <p className="text-sm font-medium text-white">{proj.project_name}</p>
+                        <span className="shrink-0 text-xs text-slate-400">{proj.hours}h</span>
                       </div>
-                      <span className={`rounded-full px-2.5 py-1 text-[10px] font-bold ${project.status === 'Over Budget' ? 'bg-rose-400/10 text-rose-200' : 'bg-emerald-400/10 text-emerald-200'}`}>
-                        {project.status}
-                      </span>
+                      <p className="mt-0.5 text-xs text-slate-500">
+                        {proj.meetings} meetings · {fmt(proj.cost)}
+                      </p>
+                      <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-slate-700">
+                        <div className="h-full rounded-full bg-blue-500" style={{ width: `${pct}%` }} />
+                      </div>
                     </div>
-                    <div className="mt-3 h-2 overflow-hidden rounded-full bg-slate-800">
-                      <div className={`h-full rounded-full ${project.status === 'Over Budget' ? 'bg-rose-300' : 'bg-teal-300'}`} style={{ width: `${Math.min(100, utilization)}%` }} />
-                    </div>
-                  </Link>
-                );
-              })}
-            </div>
+                  );
+                })}
+              </div>
+            ) : (
+              <p className="text-sm text-slate-500">No meetings assigned to your profile yet.</p>
+            )}
+          </Card>
+
+          <div className="space-y-4">
+            <MetricCard
+              label="My Meeting Hours"
+              value={`${timeAlloc.total_hours}h`}
+              detail={`Across ${timeAlloc.total_meetings} events`}
+              icon={Clock}
+            />
+            <MetricCard
+              label="My Labor Cost"
+              value={fmt(timeAlloc.total_cost)}
+              detail="Based on your hourly rate"
+              icon={Coins}
+            />
+
+            <Card padding="md">
+              <h3 className="mb-3 text-sm font-semibold text-white">Recent Events</h3>
+              <div className="space-y-2">
+                {timeAlloc.recent_events.slice(0, 4).map((evt) => (
+                  <div key={evt.id} className="rounded-lg border border-slate-800 px-3 py-2">
+                    <p className="truncate text-xs font-medium text-slate-200">{evt.title}</p>
+                    <p className="text-[10px] text-slate-500">
+                      {evt.project_name} · {evt.duration_hours}h · {new Date(evt.start_time).toLocaleDateString()}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </Card>
           </div>
-        </div>
+        </section>
+      )}
+
+      {/* Org KPIs */}
+      <section className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <MetricCard
+          label="Total Labor Cost"
+          value={fmt(metrics?.total_cost || 0)}
+          detail={`${metrics?.total_meetings || 0} meetings processed`}
+          icon={Coins}
+        />
+        <MetricCard
+          label="Attribution Accuracy"
+          value={`${metrics?.attribution_accuracy || 0}%`}
+          detail="AI confidence score"
+          icon={Percent}
+        />
+        <MetricCard
+          label="Budget Overruns"
+          value={metrics?.budget_overruns || 0}
+          detail={`${metrics?.ambiguous_meetings_flagged || 0} need review`}
+          icon={AlertTriangle}
+        />
+        <MetricCard
+          label="Active Projects"
+          value={metrics?.total_projects || 0}
+          detail="With live attribution"
+          icon={Briefcase}
+        />
       </section>
 
-      <section className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
-        {stats.map((stat) => (
-          <div key={stat.name} className="metric-card p-5">
-            <div className="relative z-10 flex items-start justify-between gap-4">
-              <div>
-                <p className="text-xs font-bold uppercase tracking-widest text-slate-500">{stat.name}</p>
-                <h3 className="mt-3 text-2xl font-extrabold text-white">{stat.value}</h3>
-                <p className="mt-2 text-xs font-semibold text-slate-400">{stat.detail}</p>
-              </div>
-              <div className={`rounded-2xl border p-3 ${stat.accent}`}>
-                <stat.icon className="h-5 w-5" />
-              </div>
-            </div>
+      {/* Quick actions */}
+      <section className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+        <Link to="/meetings?status=Needs Review" className="card flex items-center justify-between p-4 transition hover:border-slate-600">
+          <div>
+            <p className="text-xl font-semibold text-white">{metrics?.ambiguous_meetings_flagged || 0}</p>
+            <p className="text-xs text-slate-400">Meetings needing review</p>
           </div>
-        ))}
+          <CalendarClock className="h-5 w-5 text-amber-400" />
+        </Link>
+        <Link to="/anomalies" className="card flex items-center justify-between p-4 transition hover:border-slate-600">
+          <div>
+            <p className="text-xl font-semibold text-white">{metrics?.budget_overruns || 0}</p>
+            <p className="text-xs text-slate-400">Over-budget projects</p>
+          </div>
+          <AlertTriangle className="h-5 w-5 text-red-400" />
+        </Link>
+        <Link to="/projects" className="card flex items-center justify-between p-4 transition hover:border-slate-600">
+          <div>
+            <p className="text-xl font-semibold text-white">{topProjects.length}</p>
+            <p className="text-xs text-slate-400">Top tracked projects</p>
+          </div>
+          <ArrowUpRight className="h-5 w-5 text-blue-400" />
+        </Link>
       </section>
 
-      <section className="grid grid-cols-1 gap-7 xl:grid-cols-[1.45fr_0.85fr]">
-        <div className="glass-panel rounded-[24px] p-6">
-          <div className="mb-5 flex items-center justify-between gap-4">
-            <div>
-              <h3 className="text-xl font-extrabold text-white">Project Spend Versus Budget</h3>
-              <p className="text-xs font-medium text-slate-400">Overruns are now visible directly from attributed calendar cost.</p>
-            </div>
-            <Link to="/projects" className="rounded-xl border border-white/10 px-3 py-2 text-xs font-bold text-slate-200 transition hover:bg-white/5">
-              Projects
-            </Link>
-          </div>
-          <div className="h-[360px] w-full">
+      {/* Charts row */}
+      <section className="grid grid-cols-1 gap-4 xl:grid-cols-2">
+        <Card padding="lg">
+          <h3 className="mb-1 text-base font-semibold text-white">Project Spend vs Budget</h3>
+          <p className="mb-4 text-xs text-slate-500">Attributed calendar costs by project</p>
+          <div className="h-72">
             <ResponsiveContainer width="100%" height="100%">
-              <BarChart data={topProjects} margin={{ top: 20, right: 10, left: 10, bottom: 5 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="rgba(148,163,184,0.11)" />
-                <XAxis dataKey="id" stroke="#94a3b8" fontSize={11} />
-                <YAxis stroke="#94a3b8" fontSize={11} tickFormatter={(val) => `INR ${Number(val) / 1000}k`} />
+              <BarChart data={topProjects} margin={{ top: 10, right: 10, left: 0, bottom: 0 }}>
+                <CartesianGrid strokeDasharray="3 3" stroke="rgba(148,163,184,0.08)" />
+                <XAxis dataKey="id" stroke="#64748b" fontSize={11} />
+                <YAxis stroke="#64748b" fontSize={11} tickFormatter={(v) => `${Number(v) / 1000}k`} />
                 <Tooltip
-                  contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.96)', borderColor: 'rgba(94, 234, 212, 0.22)', borderRadius: '14px' }}
-                  labelStyle={{ color: '#fff', fontWeight: 'bold' }}
+                  contentStyle={{ backgroundColor: '#1a1f2e', border: '1px solid #334155', borderRadius: 8, fontSize: 12 }}
                   formatter={(value) => [fmt(Number(value)), '']}
                 />
-                <Bar name="Actual Cost" dataKey="current_cost" fill="#5eead4" radius={[6, 6, 0, 0]} />
-                <Bar name="Budget" dataKey="budget" fill="rgba(251, 191, 36, 0.42)" radius={[6, 6, 0, 0]} />
+                <Bar name="Actual" dataKey="current_cost" fill="#3b82f6" radius={[4, 4, 0, 0]} />
+                <Bar name="Budget" dataKey="budget" fill="rgba(99,102,241,0.35)" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
-        </div>
+        </Card>
 
-        <div className="glass-panel flex h-[456px] flex-col rounded-[24px] p-6">
-          <div className="mb-5 flex items-center gap-3">
-            <div className="rounded-2xl border border-teal-300/20 bg-teal-300/10 p-2.5 text-teal-200">
-              <BrainCircuit className="h-5 w-5" />
-            </div>
-            <div>
-              <h3 className="text-xl font-extrabold text-white">AI Insights Copilot</h3>
-              <p className="text-xs font-medium text-slate-400">Cost-saving actions grounded in meeting data.</p>
-            </div>
+        <Card padding="lg">
+          <h3 className="mb-1 text-base font-semibold text-white">My Project Time Split</h3>
+          <p className="mb-4 text-xs text-slate-500">Hours allocated across projects</p>
+          <div className="h-72">
+            {timeAlloc && timeAlloc.by_project.length > 0 ? (
+              <ResponsiveContainer width="100%" height="100%">
+                <PieChart>
+                  <Pie
+                    data={timeAlloc.by_project}
+                    dataKey="hours"
+                    nameKey="project_name"
+                    cx="50%"
+                    cy="50%"
+                    outerRadius={100}
+                    label={({ name, percent }) => `${(name as string).split(' ').slice(0, 2).join(' ')} ${((percent ?? 0) * 100).toFixed(0)}%`}
+                    labelLine={false}
+                    fontSize={10}
+                  >
+                    {timeAlloc.by_project.map((_, i) => (
+                      <Cell key={i} fill={CHART_COLORS[i % CHART_COLORS.length]} />
+                    ))}
+                  </Pie>
+                  <Tooltip
+                    contentStyle={{ backgroundColor: '#1a1f2e', border: '1px solid #334155', borderRadius: 8, fontSize: 12 }}
+                    formatter={(value) => [`${value}h`, 'Hours']}
+                  />
+                </PieChart>
+              </ResponsiveContainer>
+            ) : (
+              <div className="flex h-full items-center justify-center text-sm text-slate-500">
+                No time allocation data available
+              </div>
+            )}
           </div>
-          <div className="flex-1 space-y-3 overflow-y-auto pr-1">
-            {insights?.insights?.map((insight, idx) => {
+        </Card>
+      </section>
+
+      {/* Trend + departments + insights */}
+      <section className="grid grid-cols-1 gap-4 xl:grid-cols-3">
+        <Card padding="lg" className="xl:col-span-1">
+          <div className="mb-4 flex items-center gap-2">
+            <TrendingUp className="h-4 w-4 text-blue-400" />
+            <h3 className="text-base font-semibold text-white">Cost Trend</h3>
+          </div>
+          <div className="h-56">
+            <ResponsiveContainer width="100%" height="100%">
+              <LineChart data={trends} margin={{ top: 5, right: 5, left: 0, bottom: 0 }}>
+                <CartesianGrid strokeDasharray="3 3" stroke="rgba(148,163,184,0.08)" />
+                <XAxis dataKey="month" stroke="#64748b" fontSize={10} />
+                <YAxis stroke="#64748b" fontSize={10} tickFormatter={(v) => `${Number(v) / 1000}k`} />
+                <Tooltip
+                  contentStyle={{ backgroundColor: '#1a1f2e', border: '1px solid #334155', borderRadius: 8, fontSize: 12 }}
+                  formatter={(value) => [fmt(Number(value)), 'Spend']}
+                />
+                <Line type="monotone" dataKey="cost" stroke="#3b82f6" strokeWidth={2} dot={{ fill: '#3b82f6', r: 3 }} />
+              </LineChart>
+            </ResponsiveContainer>
+          </div>
+        </Card>
+
+        <Card padding="lg" className="xl:col-span-1">
+          <h3 className="mb-4 text-base font-semibold text-white">Department Allocation</h3>
+          <div className="space-y-3">
+            {summary?.department_costs.map((dept) => (
+              <div key={dept.department}>
+                <div className="flex justify-between text-sm">
+                  <span className="text-slate-300">{dept.department}</span>
+                  <span className="font-medium text-white">{fmt(dept.cost)}</span>
+                </div>
+                <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-slate-800">
+                  <div
+                    className="h-full rounded-full bg-blue-500"
+                    style={{ width: `${(dept.cost / maxDeptCost) * 100}%` }}
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
+        </Card>
+
+        <Card padding="lg" className="xl:col-span-1">
+          <h3 className="mb-1 text-base font-semibold text-white">AI Recommendations</h3>
+          <p className="mb-3 text-xs text-slate-500">Nemotron-powered insights</p>
+          <div className="max-h-56 space-y-2 overflow-y-auto">
+            {insights?.insights?.slice(0, 5).map((insight, idx) => {
               const isApplied = insights.applied?.includes(insight);
-              const isActionable = /duration|shortening|reducing|limiting|budget|exceeded|over/i.test(insight);
+              const isActionable = /duration|shortening|reducing|budget|exceeded|over/i.test(insight);
               return (
                 <div
                   key={idx}
-                  className={`rounded-2xl border p-3 text-xs leading-relaxed transition ${
-                    isApplied
-                      ? 'border-emerald-300/25 bg-emerald-300/10 text-emerald-100'
-                      : 'border-white/7 bg-white/[0.035] text-slate-300 hover:border-teal-300/20'
+                  className={`rounded-lg border px-3 py-2 text-xs leading-relaxed ${
+                    isApplied ? 'border-emerald-800/50 bg-emerald-900/20 text-emerald-300' : 'border-slate-800 text-slate-400'
                   }`}
                 >
-                  <div className="flex items-start gap-3">
-                    <div className={`mt-0.5 rounded-lg p-1.5 ${isApplied ? 'bg-emerald-300/15 text-emerald-200' : 'bg-teal-300/10 text-teal-200'}`}>
-                      {isApplied ? <CheckCircle2 className="h-3.5 w-3.5" /> : <Cpu className="h-3.5 w-3.5" />}
-                    </div>
+                  <div className="flex items-start gap-2">
+                    {isApplied && <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-400" />}
                     <p className="flex-1">{insight}</p>
                   </div>
-                  {isActionable && (
-                    <div className="mt-3 flex justify-end">
-                      {isApplied ? (
-                        <span className="rounded-lg border border-emerald-300/20 bg-emerald-300/10 px-2.5 py-1 text-[10px] font-bold text-emerald-200">
-                          Implemented
-                        </span>
-                      ) : (
-                        <button
-                          onClick={() => applyInsightMutation.mutate(insight)}
-                          disabled={applyInsightMutation.isPending}
-                          className="focus-ring rounded-lg bg-teal-300 px-2.5 py-1 text-[10px] font-extrabold text-slate-950 transition hover:bg-teal-200 disabled:opacity-50"
-                        >
-                          Apply Recommendation
-                        </button>
-                      )}
-                    </div>
+                  {isActionable && !isApplied && (
+                    <button
+                      onClick={() => applyInsightMutation.mutate(insight)}
+                      disabled={applyInsightMutation.isPending}
+                      className="mt-2 text-[10px] font-medium text-blue-400 hover:text-blue-300 disabled:opacity-50"
+                    >
+                      Apply
+                    </button>
                   )}
                 </div>
               );
             })}
           </div>
-        </div>
-      </section>
-
-      <section className="grid grid-cols-1 gap-7 xl:grid-cols-2">
-        <div className="glass-panel rounded-[24px] p-6">
-          <div className="mb-5 flex items-center gap-3">
-            <TrendingUp className="h-5 w-5 text-amber-300" />
-            <div>
-              <h3 className="text-xl font-extrabold text-white">Six-Month Cost Trend</h3>
-              <p className="text-xs font-medium text-slate-400">Aggregated labor spend from historical project data.</p>
-            </div>
-          </div>
-          <div className="h-72 w-full">
-            <ResponsiveContainer width="100%" height="100%">
-              <LineChart data={trends} margin={{ top: 10, right: 10, left: 10, bottom: 5 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="rgba(148,163,184,0.11)" />
-                <XAxis dataKey="month" stroke="#94a3b8" fontSize={11} />
-                <YAxis stroke="#94a3b8" fontSize={11} tickFormatter={(val) => `INR ${Number(val) / 1000}k`} />
-                <Tooltip
-                  contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.96)', borderColor: 'rgba(251, 191, 36, 0.22)', borderRadius: '14px' }}
-                  formatter={(value) => [fmt(Number(value)), 'Spend']}
-                />
-                <Line type="monotone" dataKey="cost" stroke="#fbbf24" strokeWidth={3} dot={{ fill: '#fbbf24', r: 4 }} activeDot={{ r: 6 }} />
-              </LineChart>
-            </ResponsiveContainer>
-          </div>
-        </div>
-
-        <div className="glass-panel rounded-[24px] p-6">
-          <div className="mb-6 flex items-center justify-between gap-4">
-            <div>
-              <h3 className="text-xl font-extrabold text-white">Department Allocation</h3>
-              <p className="text-xs font-medium text-slate-400">Where meeting-driven labor cost is concentrated.</p>
-            </div>
-            <Users className="h-5 w-5 text-teal-200" />
-          </div>
-          <div className="space-y-4">
-            {summary?.department_costs.map((dept) => {
-              const percent = (dept.cost / maxDeptCost) * 100;
-              return (
-                <div key={dept.department} className="rounded-2xl border border-white/7 bg-white/[0.035] p-4">
-                  <div className="flex items-center justify-between gap-4 text-sm">
-                    <span className="font-bold text-white">{dept.department}</span>
-                    <span className="font-extrabold text-slate-200">{fmt(dept.cost)}</span>
-                  </div>
-                  <div className="mt-3 h-2.5 overflow-hidden rounded-full bg-slate-800">
-                    <div className="h-full rounded-full bg-gradient-to-r from-teal-300 to-amber-300" style={{ width: `${percent}%` }} />
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-          <div className="mt-5 text-right">
-            <Link to="/analytics" className="text-xs font-bold text-teal-200 transition hover:text-teal-100">
-              View full analytics
-            </Link>
-          </div>
-        </div>
+        </Card>
       </section>
     </div>
   );

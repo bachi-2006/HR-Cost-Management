@@ -32,12 +32,10 @@ export default function Login() {
   const loginMutation = useMutation({
     mutationFn: api.loginGoogle,
     onSuccess: () => {
-      queryClient.invalidateQueries(); // Refresh auth queries
+      queryClient.invalidateQueries();
       window.location.href = '/dashboard';
     },
-    onError: (err) => {
-      alert('Login failed: ' + err.message);
-    }
+    onError: (err) => alert('Login failed: ' + err.message),
   });
 
   const demoMutation = useMutation({
@@ -46,9 +44,7 @@ export default function Login() {
       queryClient.invalidateQueries();
       window.location.href = '/dashboard';
     },
-    onError: (err) => {
-      alert('Demo sign-in failed: ' + err.message);
-    }
+    onError: (err) => alert('Demo sign-in failed: ' + err.message),
   });
 
   useEffect(() => {
@@ -65,7 +61,6 @@ export default function Login() {
       }
       if (accessToken) {
         localStorage.setItem('google_access_token', accessToken);
-        // Clean URL hash
         window.history.replaceState(null, '', window.location.pathname);
         loginMutation.mutate(accessToken);
       }
@@ -82,26 +77,22 @@ export default function Login() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0b0f19] flex items-center justify-center p-4">
-      {/* Decorative gradient glowing spheres */}
-      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
-      <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl pointer-events-none"></div>
-
-      <div className="w-full max-w-md glass-panel p-8 rounded-3xl text-center relative z-10">
-        <div className="flex justify-center mb-6">
-          <div className="p-4 bg-indigo-600/20 border border-indigo-500/30 rounded-2xl">
-            <Coins className="w-10 h-10 text-indigo-400" />
+    <div className="flex min-h-screen items-center justify-center bg-[#0f1419] p-4">
+      <div className="card w-full max-w-md p-8 text-center">
+        <div className="mb-6 flex justify-center">
+          <div className="rounded-xl bg-blue-500/15 p-3">
+            <Coins className="h-8 w-8 text-blue-400" />
           </div>
         </div>
 
-        <h1 className="text-3xl font-extrabold text-white tracking-tight mb-2">CostIntel</h1>
-        <p className="text-slate-400 text-sm mb-8 font-medium">
-          AI-Powered Calendar-to-Cost Attribution & Workforce Intelligence Platform
+        <h1 className="mb-2 text-2xl font-semibold text-white">CostIntel</h1>
+        <p className="mb-8 text-sm text-slate-400">
+          AI-powered calendar-to-cost attribution platform
         </p>
 
-        <div className="space-y-4 mb-6">
+        <div className="mb-6 space-y-3">
           {oauthError && (
-            <div className="flex items-start gap-3 rounded-2xl border border-amber-500/25 bg-amber-500/10 p-3 text-left text-xs text-amber-200">
+            <div className="flex items-start gap-2 rounded-lg border border-amber-800/50 bg-amber-900/20 p-3 text-left text-xs text-amber-300">
               <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" />
               <span>{oauthError}</span>
             </div>
@@ -110,25 +101,25 @@ export default function Login() {
           <button
             onClick={handleGoogleLogin}
             disabled={loginMutation.isPending}
-            className="w-full flex items-center justify-center gap-3 px-6 py-3.5 bg-indigo-600 hover:bg-indigo-500 disabled:opacity-50 text-white font-semibold rounded-2xl transition-all duration-200 cursor-pointer shadow-lg shadow-indigo-600/20"
+            className="btn-primary flex w-full items-center justify-center gap-2 px-6 py-3 text-sm disabled:opacity-50"
           >
-            <LogIn className="w-5 h-5" />
-            {loginMutation.isPending ? 'Connecting...' : 'Sign In with Google'}
+            <LogIn className="h-4 w-4" />
+            {loginMutation.isPending ? 'Connecting...' : 'Sign in with Google'}
           </button>
 
           <button
             onClick={() => demoMutation.mutate()}
             disabled={demoMutation.isPending}
-            className="w-full flex items-center justify-center gap-3 px-6 py-3.5 bg-white/5 hover:bg-white/10 disabled:opacity-50 text-slate-200 font-semibold rounded-2xl transition-all duration-200 cursor-pointer border border-white/10"
+            className="flex w-full items-center justify-center gap-2 rounded-lg border border-slate-700 px-6 py-3 text-sm font-medium text-slate-300 transition hover:bg-slate-800 disabled:opacity-50"
           >
-            <PlayCircle className="w-5 h-5" />
-            {demoMutation.isPending ? 'Opening Demo...' : 'Continue with Demo Calendar'}
+            <PlayCircle className="h-4 w-4" />
+            {demoMutation.isPending ? 'Opening demo...' : 'Continue with demo calendar'}
           </button>
         </div>
 
-        <div className="text-xs text-slate-500">
+        <p className="text-xs text-slate-600">
           Google sign-in requires an authorized OAuth client for this local URL.
-        </div>
+        </p>
       </div>
     </div>
   );
