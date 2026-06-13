@@ -1,0 +1,11 @@
+.venv/
+frontend/node_modules/
+frontend/dist/
+frontend/vite.log
+backend/__pycache__/
+backend/server.log
+*.pyc
+.env
+.env.local
+frontend/.env.local
+backend/.env

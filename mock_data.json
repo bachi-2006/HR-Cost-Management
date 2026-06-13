@@ -1,0 +1,2134 @@
+{
+  "employees": [
+    {
+      "id": "EMP001",
+      "name": "Amit Patel",
+      "department": "Engineering",
+      "designation": "Senior Software Engineer",
+      "hourly_rate": 800,
+      "email": "amit.patel@company.com"
+    },
+    {
+      "id": "EMP002",
+      "name": "Priya Sharma",
+      "department": "Engineering",
+      "designation": "Backend Developer",
+      "hourly_rate": 800,
+      "email": "priya.sharma@company.com"
+    },
+    {
+      "id": "EMP003",
+      "name": "Vikram Singh",
+      "department": "Engineering",
+      "designation": "Frontend Architect",
+      "hourly_rate": 800,
+      "email": "vikram.singh@company.com"
+    },
+    {
+      "id": "EMP004",
+      "name": "Sunita Rao",
+      "department": "Engineering",
+      "designation": "QA Engineer",
+      "hourly_rate": 800,
+      "email": "sunita.rao@company.com"
+    },
+    {
+      "id": "EMP005",
+      "name": "Arjun Nair",
+      "department": "Engineering",
+      "designation": "DevOps Specialist",
+      "hourly_rate": 800,
+      "email": "arjun.nair@company.com"
+    },
+    {
+      "id": "EMP006",
+      "name": "Deepa Joshi",
+      "department": "Engineering",
+      "designation": "Fullstack Engineer",
+      "hourly_rate": 800,
+      "email": "deepa.joshi@company.com"
+    },
+    {
+      "id": "EMP007",
+      "name": "Sanjay Kumar",
+      "department": "Engineering",
+      "designation": "Mobile Developer",
+      "hourly_rate": 800,
+      "email": "sanjay.kumar@company.com"
+    },
+    {
+      "id": "EMP008",
+      "name": "Neha Gupta",
+      "department": "Engineering",
+      "designation": "Software Developer",
+      "hourly_rate": 800,
+      "email": "neha.gupta@company.com"
+    },
+    {
+      "id": "EMP009",
+      "name": "Rohith Sharma",
+      "department": "AI/Data Science",
+      "designation": "Lead AI Scientist",
+      "hourly_rate": 1000,
+      "email": "rohith.sharma@company.com"
+    },
+    {
+      "id": "EMP010",
+      "name": "Priya Menon",
+      "department": "AI/Data Science",
+      "designation": "Data Engineer",
+      "hourly_rate": 1000,
+      "email": "priya.menon@company.com"
+    },
+    {
+      "id": "EMP011",
+      "name": "Rahul Verma",
+      "department": "AI/Data Science",
+      "designation": "NLP Research Engineer",
+      "hourly_rate": 1000,
+      "email": "rahul.verma@company.com"
+    },
+    {
+      "id": "EMP012",
+      "name": "Aditi Deshmukh",
+      "department": "AI/Data Science",
+      "designation": "Machine Learning Engineer",
+      "hourly_rate": 1000,
+      "email": "aditi.deshmukh@company.com"
+    },
+    {
+      "id": "EMP013",
+      "name": "Vikram Malhotra",
+      "department": "Product",
+      "designation": "Senior Product Manager",
+      "hourly_rate": 900,
+      "email": "vikram.malhotra@company.com"
+    },
+    {
+      "id": "EMP014",
+      "name": "Kavita Reddy",
+      "department": "Product",
+      "designation": "Lead UX Designer",
+      "hourly_rate": 900,
+      "email": "kavita.reddy@company.com"
+    },
+    {
+      "id": "EMP015",
+      "name": "Samir Shah",
+      "department": "Product",
+      "designation": "Product Specialist",
+      "hourly_rate": 900,
+      "email": "samir.shah@company.com"
+    },
+    {
+      "id": "EMP016",
+      "name": "Meera Nair",
+      "department": "HR",
+      "designation": "HR Director",
+      "hourly_rate": 500,
+      "email": "meera.nair@company.com"
+    },
+    {
+      "id": "EMP017",
+      "name": "Rohan Mehta",
+      "department": "HR",
+      "designation": "Talent Acquisition Lead",
+      "hourly_rate": 500,
+      "email": "rohan.mehta@company.com"
+    },
+    {
+      "id": "EMP018",
+      "name": "Anand Mahindra",
+      "department": "Management",
+      "designation": "CEO / Founder",
+      "hourly_rate": 1500,
+      "email": "anand.mahindra@company.com"
+    },
+    {
+      "id": "EMP019",
+      "name": "Shanti Iyer",
+      "department": "Management",
+      "designation": "VP of Engineering",
+      "hourly_rate": 1500,
+      "email": "shanti.iyer@company.com"
+    },
+    {
+      "id": "EMP020",
+      "name": "Rajesh Khanna",
+      "department": "Management",
+      "designation": "Chief Financial Officer",
+      "hourly_rate": 1500,
+      "email": "rajesh.khanna@company.com"
+    }
+  ],
+  "projects": [
+    {
+      "id": "P01",
+      "name": "AI Cost Intelligence Engine",
+      "budget": 30000,
+      "current_cost": 48800.0,
+      "status": "Over Budget",
+      "department": "AI/Data Science",
+      "created_at": "2026-01-05T09:00:00Z",
+      "previous_cost": 44800.0,
+      "insights": [
+        "AI Cost Intelligence Engine is over budget: INR 34,800 spent against INR 30,000 allocated (116% utilization).",
+        "Review high-cost and recurring meetings for AI Cost Intelligence Engine; reducing duration or attendee count can immediately reduce labor spend.",
+        "Flag low-confidence attribution and budget variance together so finance can validate INR 4,800 of overrun before the next planning cycle."
+      ]
+    },
+    {
+      "id": "P02",
+      "name": "Customer Analytics Dashboard",
+      "budget": 500000,
+      "current_cost": 11000.0,
+      "status": "On Track",
+      "department": "Product",
+      "created_at": "2026-01-10T10:30:00Z",
+      "previous_cost": 11000.0,
+      "insights": [
+        "Workforce meeting costs consume 2% of the project budget limit (11,000.0 INR spent / 500,000 INR budget).",
+        "This project has logged 4 meetings totaling 3.5 hours, with an average efficiency rating of 78/100.",
+        "Meeting expenditure is on track. Maintain lean sync groups and keep meeting durations under 45 minutes."
+      ]
+    },
+    {
+      "id": "P03",
+      "name": "HR Automation Platform",
+      "budget": 450000,
+      "current_cost": 14450.0,
+      "status": "On Track",
+      "department": "HR",
+      "created_at": "2026-01-15T09:00:00Z",
+      "previous_cost": 14450.0,
+      "insights": [
+        "The project's workforce meetings are currently spending 14450.0 INR, which is 32.22% of the total budget. To improve cost efficiency, consider optimizing meeting durations and attendee numbers.",
+        "The average meeting duration is 1.0h, but the third meeting has a duration of only 0.5h. This could be an opportunity to use the time for additional important discussions or to reduce the meeting duration of similar meetings to save costs.",
+        "Implement a meeting scheduling tool that allows for real-time tracking of meeting durations and attendee numbers. This will help in identifying patterns and trends, enabling the team to make data-driven decisions to save costs and reduce meeting overload."
+      ]
+    },
+    {
+      "id": "P04",
+      "name": "Mobile Banking App",
+      "budget": 15000,
+      "current_cost": 16300.0,
+      "status": "Over Budget",
+      "department": "Engineering",
+      "created_at": "2026-01-20T08:00:00Z",
+      "previous_cost": 16300.0,
+      "insights": [
+        "Mobile Banking App is over budget: INR 16,300 spent against INR 15,000 allocated (108.7% utilization).",
+        "Review high-cost and recurring meetings for Mobile Banking App; reducing duration or attendee count can immediately reduce labor spend.",
+        "Flag low-confidence attribution and budget variance together so finance can validate INR 1,300 of overrun before the next planning cycle."
+      ]
+    },
+    {
+      "id": "P05",
+      "name": "Cloud Migration Initiative",
+      "budget": 700000,
+      "current_cost": 13300.0,
+      "status": "On Track",
+      "department": "Engineering",
+      "created_at": "2026-01-22T09:00:00Z",
+      "previous_cost": 13300.0,
+      "insights": [
+        "The project's budget is on track, but a significant portion of it is allocated to workforce meetings, indicating a potential area for cost optimization.",
+        "The majority of meetings are Sprint Planning sessions with 5 attendees. Consider conducting these meetings with a smaller, more focused group to reduce costs and improve meeting efficiency.",
+        "Implement a meeting scheduling tool to track and optimize meeting durations, attendees, and costs. This will help in identifying patterns and trends, enabling data-driven decisions to save money on meetings."
+      ]
+    },
+    {
+      "id": "P06",
+      "name": "Sales Forecasting Engine",
+      "budget": 550000,
+      "current_cost": 9100.0,
+      "status": "On Track",
+      "department": "AI/Data Science",
+      "created_at": "2026-02-01T11:00:00Z",
+      "previous_cost": 9100.0,
+      "insights": [
+        "Workforce meeting costs consume 2% of the project budget limit (9,100.0 INR spent / 550,000 INR budget).",
+        "This project has logged 3 meetings totaling 3.0 hours, with an average efficiency rating of 73/100.",
+        "Meeting expenditure is on track. Maintain lean sync groups and keep meeting durations under 45 minutes."
+      ]
+    },
+    {
+      "id": "P07",
+      "name": "Website Revamp",
+      "budget": 300000,
+      "current_cost": 11700.0,
+      "status": "On Track",
+      "department": "Product",
+      "created_at": "2026-02-10T09:30:00Z",
+      "previous_cost": 11700.0,
+      "insights": [
+        "The project's workforce meetings are consistently on track, but the cost allocation for meetings is a significant portion (39%) of the total budget. To improve cost efficiency, consider allocating a smaller budget for meetings.",
+        "The duration of meetings varies significantly, with some being 1.0 hours and one being 0.5 hours. To reduce meeting overload, suggest standardizing meeting durations to 1 hour where possible.",
+        "The number of attendees in status update meetings is higher than in sprint planning meetings. To save costs, recommend limiting the number of attendees in status updates to only those who need to be informed, and consider recording minutes to ensure all important information is captured."
+      ]
+    },
+    {
+      "id": "P08",
+      "name": "Recruitment Optimization",
+      "budget": 350000,
+      "current_cost": 10800.0,
+      "status": "On Track",
+      "department": "HR",
+      "created_at": "2026-02-15T09:00:00Z",
+      "previous_cost": 10800.0,
+      "insights": [
+        "The project's workforce meetings are currently consuming 30% of the total budget (10800 / 350000 * 100), indicating a potential area for optimization.",
+        "Adjusting the meeting duration for the 'Status Update' sessions from 1.5 hours to 1 hour could save INR 1500 per meeting, reducing overall meeting costs by 25% for these specific meetings.",
+        "Implementing a meeting scheduling tool to automate the invitation process and reduce the number of attendees by 10% in each meeting could lead to a cost saving of INR 600 per meeting on average"
+      ]
+    },
+    {
+      "id": "P09",
+      "name": "Internal Training Program",
+      "budget": 200000,
+      "current_cost": 12500.0,
+      "status": "On Track",
+      "department": "Management",
+      "created_at": "2026-03-01T09:00:00Z",
+      "previous_cost": 12500.0,
+      "insights": [
+        "The project's workforce meetings are currently spending INR 25050.0, which is 20% of the total budget. To improve cost efficiency, consider allocating 80% of the budget to other project activities.",
+        "The average meeting duration is 1.25h, with 5 attendees in most cases. To reduce meeting overload, suggest limiting the duration of status update meetings to 0.25h and reducing the number of attendees by 1 in these sessions.",
+        "Implement a meeting cost tracking system to monitor and optimize meeting expenses. This will help identify areas for cost reduction and ensure that meetings are held only when necessary."
+      ]
+    },
+    {
+      "id": "P10",
+      "name": "Data Warehouse Upgrade",
+      "budget": 12000,
+      "current_cost": 13550.0,
+      "status": "Over Budget",
+      "department": "Engineering",
+      "created_at": "2026-03-05T09:00:00Z",
+      "previous_cost": 13550.0,
+      "insights": [
+        "Data Warehouse Upgrade is over budget: INR 13,550 spent against INR 12,000 allocated (112.9% utilization).",
+        "Review high-cost and recurring meetings for Data Warehouse Upgrade; reducing duration or attendee count can immediately reduce labor spend.",
+        "Flag low-confidence attribution and budget variance together so finance can validate INR 1,550 of overrun before the next planning cycle."
+      ]
+    }
+  ],
+  "meetings": [
+    {
+      "id": "M001",
+      "calendar_event_id": "evt_m001_1767587400",
+      "title": "AI Cost Intelligence Engine - Sprint Planning",
+      "description": "Discuss and align on details regarding AI Cost Intelligence Engine - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-06-09T10:00:00Z",
+      "end_time": "2026-06-09T11:00:00Z",
+      "duration_hours": 1.0,
+      "organizer": "EMP005",
+      "attendees": [
+        "EMP005",
+        "EMP018",
+        "EMP006",
+        "EMP015"
+      ],
+      "cost": 4000.0,
+      "efficiency_score": 85,
+      "ai_attribution": {
+        "project_id": "P01",
+        "project_name": "AI Cost Intelligence Engine",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-06-07T10:00:00Z"
+    },
+    {
+      "id": "M002",
+      "calendar_event_id": "evt_m002_1767936600",
+      "title": "Customer Analytics Dashboard - Sprint Planning",
+      "description": "Discuss and align on details regarding Customer Analytics Dashboard - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-06-13T11:00:00Z",
+      "end_time": "2026-06-13T12:30:00Z",
+      "duration_hours": 1.5,
+      "organizer": "EMP003",
+      "attendees": [
+        "EMP003",
+        "EMP002",
+        "EMP015",
+        "EMP001",
+        "EMP019"
+      ],
+      "cost": 7200.0,
+      "efficiency_score": 65,
+      "ai_attribution": {
+        "project_id": "P02",
+        "project_name": "Customer Analytics Dashboard",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-06-11T11:00:00Z"
+    },
+    {
+      "id": "M003",
+      "calendar_event_id": "evt_m003_1768285800",
+      "title": "HR Automation Platform - Sprint Planning",
+      "description": "Discuss and align on details regarding HR Automation Platform - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-06-17T12:00:00Z",
+      "end_time": "2026-06-17T13:00:00Z",
+      "duration_hours": 1.0,
+      "organizer": "EMP005",
+      "attendees": [
+        "EMP005",
+        "EMP002",
+        "EMP014"
+      ],
+      "cost": 2500.0,
+      "efficiency_score": 100,
+      "ai_attribution": {
+        "project_id": "P03",
+        "project_name": "HR Automation Platform",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-06-15T12:00:00Z"
+    },
+    {
+      "id": "M004",
+      "calendar_event_id": "evt_m004_1768635000",
+      "title": "Mobile Banking App - Sprint Planning",
+      "description": "Discuss and align on details regarding Mobile Banking App - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-06-21T13:00:00Z",
+      "end_time": "2026-06-21T14:30:00Z",
+      "duration_hours": 1.5,
+      "organizer": "EMP014",
+      "attendees": [
+        "EMP014",
+        "EMP020",
+        "EMP012",
+        "EMP011"
+      ],
+      "cost": 6600.0,
+      "efficiency_score": 65,
+      "ai_attribution": {
+        "project_id": "P04",
+        "project_name": "Mobile Banking App",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-06-19T13:00:00Z"
+    },
+    {
+      "id": "M005",
+      "calendar_event_id": "evt_m005_1768984200",
+      "title": "Cloud Migration Initiative - Sprint Planning",
+      "description": "Discuss and align on details regarding Cloud Migration Initiative - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-06-25T14:00:00Z",
+      "end_time": "2026-06-25T14:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP005",
+      "attendees": [
+        "EMP005",
+        "EMP017",
+        "EMP011"
+      ],
+      "cost": 1150.0,
+      "efficiency_score": 100,
+      "ai_attribution": {
+        "project_id": "P05",
+        "project_name": "Cloud Migration Initiative",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-06-23T14:00:00Z"
+    },
+    {
+      "id": "M006",
+      "calendar_event_id": "evt_m006_1769333400",
+      "title": "Sales Forecasting Engine - Sprint Planning",
+      "description": "Discuss and align on details regarding Sales Forecasting Engine - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-06-29T15:00:00Z",
+      "end_time": "2026-06-29T15:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP016",
+      "attendees": [
+        "EMP016",
+        "EMP020",
+        "EMP009"
+      ],
+      "cost": 1500.0,
+      "efficiency_score": 100,
+      "ai_attribution": {
+        "project_id": "P06",
+        "project_name": "Sales Forecasting Engine",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-06-27T15:00:00Z"
+    },
+    {
+      "id": "M007",
+      "calendar_event_id": "evt_m007_1769077800",
+      "title": "Website Revamp - Sprint Planning",
+      "description": "Discuss and align on details regarding Website Revamp - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-06-26T16:00:00Z",
+      "end_time": "2026-06-26T17:00:00Z",
+      "duration_hours": 1.0,
+      "organizer": "EMP019",
+      "attendees": [
+        "EMP019",
+        "EMP008",
+        "EMP015",
+        "EMP009"
+      ],
+      "cost": 4200.0,
+      "efficiency_score": 85,
+      "ai_attribution": {
+        "project_id": "P07",
+        "project_name": "Website Revamp",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-06-24T16:00:00Z"
+    },
+    {
+      "id": "M008",
+      "calendar_event_id": "evt_m008_1769398200",
+      "title": "Recruitment Optimization - Sprint Planning",
+      "description": "Discuss and align on details regarding Recruitment Optimization - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-06-30T09:00:00Z",
+      "end_time": "2026-06-30T09:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP016",
+      "attendees": [
+        "EMP016",
+        "EMP007",
+        "EMP002",
+        "EMP019",
+        "EMP011"
+      ],
+      "cost": 2300.0,
+      "efficiency_score": 95,
+      "ai_attribution": {
+        "project_id": "P08",
+        "project_name": "Recruitment Optimization",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-06-28T09:00:00Z"
+    },
+    {
+      "id": "M009",
+      "calendar_event_id": "evt_m009_1769747400",
+      "title": "Internal Training Program - Sprint Planning",
+      "description": "Discuss and align on details regarding Internal Training Program - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-07-04T10:00:00Z",
+      "end_time": "2026-07-04T10:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP012",
+      "attendees": [
+        "EMP012",
+        "EMP008",
+        "EMP016",
+        "EMP017"
+      ],
+      "cost": 1400.0,
+      "efficiency_score": 95,
+      "ai_attribution": {
+        "project_id": "P09",
+        "project_name": "Internal Training Program",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-07-02T10:00:00Z"
+    },
+    {
+      "id": "M010",
+      "calendar_event_id": "evt_m010_1770096600",
+      "title": "Data Warehouse Upgrade - Sprint Planning",
+      "description": "Discuss and align on details regarding Data Warehouse Upgrade - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-07-08T11:00:00Z",
+      "end_time": "2026-07-08T12:30:00Z",
+      "duration_hours": 1.5,
+      "organizer": "EMP015",
+      "attendees": [
+        "EMP015",
+        "EMP017",
+        "EMP014",
+        "EMP006",
+        "EMP019"
+      ],
+      "cost": 6900.0,
+      "efficiency_score": 65,
+      "ai_attribution": {
+        "project_id": "P10",
+        "project_name": "Data Warehouse Upgrade",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-07-06T11:00:00Z"
+    },
+    {
+      "id": "M011",
+      "calendar_event_id": "evt_m011_1770445800",
+      "title": "AI Cost Intelligence Engine - Sprint Planning",
+      "description": "Discuss and align on details regarding AI Cost Intelligence Engine - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-07-12T12:00:00Z",
+      "end_time": "2026-07-12T13:30:00Z",
+      "duration_hours": 1.5,
+      "organizer": "EMP009",
+      "attendees": [
+        "EMP009",
+        "EMP004",
+        "EMP011",
+        "EMP017",
+        "EMP013"
+      ],
+      "cost": 6300.0,
+      "efficiency_score": 65,
+      "ai_attribution": {
+        "project_id": "P01",
+        "project_name": "AI Cost Intelligence Engine",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-07-10T12:00:00Z"
+    },
+    {
+      "id": "M012",
+      "calendar_event_id": "evt_m012_1770795000",
+      "title": "Customer Analytics Dashboard - Sprint Planning",
+      "description": "Discuss and align on details regarding Customer Analytics Dashboard - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-07-16T13:00:00Z",
+      "end_time": "2026-07-16T13:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP011",
+      "attendees": [
+        "EMP011",
+        "EMP013"
+      ],
+      "cost": 950.0,
+      "efficiency_score": 100,
+      "ai_attribution": {
+        "project_id": "P02",
+        "project_name": "Customer Analytics Dashboard",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-07-14T13:00:00Z"
+    },
+    {
+      "id": "M013",
+      "calendar_event_id": "evt_m013_1771144200",
+      "title": "HR Automation Platform - Sprint Planning",
+      "description": "Discuss and align on details regarding HR Automation Platform - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-07-20T14:00:00Z",
+      "end_time": "2026-07-20T15:00:00Z",
+      "duration_hours": 1.0,
+      "organizer": "EMP006",
+      "attendees": [
+        "EMP006",
+        "EMP018",
+        "EMP004"
+      ],
+      "cost": 3100.0,
+      "efficiency_score": 90,
+      "ai_attribution": {
+        "project_id": "P03",
+        "project_name": "HR Automation Platform",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-07-18T14:00:00Z"
+    },
+    {
+      "id": "M014",
+      "calendar_event_id": "evt_m014_1770888600",
+      "title": "Mobile Banking App - Sprint Planning",
+      "description": "Discuss and align on details regarding Mobile Banking App - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-07-17T15:00:00Z",
+      "end_time": "2026-07-17T16:30:00Z",
+      "duration_hours": 1.5,
+      "organizer": "EMP005",
+      "attendees": [
+        "EMP005",
+        "EMP010"
+      ],
+      "cost": 2700.0,
+      "efficiency_score": 80,
+      "ai_attribution": {
+        "project_id": "P04",
+        "project_name": "Mobile Banking App",
+        "confidence_score": 45,
+        "confidence_category": "Ambiguous",
+        "is_correct": true,
+        "status": "Needs Review"
+      },
+      "created_at": "2026-07-15T15:00:00Z"
+    },
+    {
+      "id": "M015",
+      "calendar_event_id": "evt_m015_1771237800",
+      "title": "Cloud Migration Initiative - Sprint Planning",
+      "description": "Discuss and align on details regarding Cloud Migration Initiative - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-07-21T16:00:00Z",
+      "end_time": "2026-07-21T17:30:00Z",
+      "duration_hours": 1.5,
+      "organizer": "EMP016",
+      "attendees": [
+        "EMP016",
+        "EMP011",
+        "EMP012",
+        "EMP005",
+        "EMP014"
+      ],
+      "cost": 6300.0,
+      "efficiency_score": 65,
+      "ai_attribution": {
+        "project_id": "P05",
+        "project_name": "Cloud Migration Initiative",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-07-19T16:00:00Z"
+    },
+    {
+      "id": "M016",
+      "calendar_event_id": "evt_m016_1771558200",
+      "title": "Sales Forecasting Engine - Sprint Planning",
+      "description": "Discuss and align on details regarding Sales Forecasting Engine - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-07-25T09:00:00Z",
+      "end_time": "2026-07-25T10:30:00Z",
+      "duration_hours": 1.5,
+      "organizer": "EMP005",
+      "attendees": [
+        "EMP005",
+        "EMP001",
+        "EMP012",
+        "EMP002",
+        "EMP004"
+      ],
+      "cost": 6300.0,
+      "efficiency_score": 65,
+      "ai_attribution": {
+        "project_id": "P06",
+        "project_name": "Sales Forecasting Engine",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-07-23T09:00:00Z"
+    },
+    {
+      "id": "M017",
+      "calendar_event_id": "evt_m017_1771907400",
+      "title": "Website Revamp - Sprint Planning",
+      "description": "Discuss and align on details regarding Website Revamp - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-07-29T10:00:00Z",
+      "end_time": "2026-07-29T11:00:00Z",
+      "duration_hours": 1.0,
+      "organizer": "EMP002",
+      "attendees": [
+        "EMP002",
+        "EMP012",
+        "EMP014",
+        "EMP006"
+      ],
+      "cost": 3500.0,
+      "efficiency_score": 85,
+      "ai_attribution": {
+        "project_id": "P07",
+        "project_name": "Website Revamp",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-07-27T10:00:00Z"
+    },
+    {
+      "id": "M018",
+      "calendar_event_id": "evt_m018_1772256600",
+      "title": "Recruitment Optimization - Sprint Planning",
+      "description": "Discuss and align on details regarding Recruitment Optimization - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-08-02T11:00:00Z",
+      "end_time": "2026-08-02T11:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP009",
+      "attendees": [
+        "EMP009",
+        "EMP013",
+        "EMP017",
+        "EMP004",
+        "EMP015"
+      ],
+      "cost": 2050.0,
+      "efficiency_score": 95,
+      "ai_attribution": {
+        "project_id": "P08",
+        "project_name": "Recruitment Optimization",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-07-31T11:00:00Z"
+    },
+    {
+      "id": "M019",
+      "calendar_event_id": "evt_m019_1772605800",
+      "title": "Internal Training Program - Sprint Planning",
+      "description": "Discuss and align on details regarding Internal Training Program - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-08-06T12:00:00Z",
+      "end_time": "2026-08-06T13:30:00Z",
+      "duration_hours": 1.5,
+      "organizer": "EMP020",
+      "attendees": [
+        "EMP020",
+        "EMP016",
+        "EMP009",
+        "EMP011",
+        "EMP015"
+      ],
+      "cost": 7350.0,
+      "efficiency_score": 65,
+      "ai_attribution": {
+        "project_id": "P09",
+        "project_name": "Internal Training Program",
+        "confidence_score": 45,
+        "confidence_category": "Ambiguous",
+        "is_correct": true,
+        "status": "Needs Review"
+      },
+      "created_at": "2026-08-04T12:00:00Z"
+    },
+    {
+      "id": "M020",
+      "calendar_event_id": "evt_m020_1772955000",
+      "title": "Data Warehouse Upgrade - Sprint Planning",
+      "description": "Discuss and align on details regarding Data Warehouse Upgrade - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-08-10T13:00:00Z",
+      "end_time": "2026-08-10T14:30:00Z",
+      "duration_hours": 1.5,
+      "organizer": "EMP011",
+      "attendees": [
+        "EMP011",
+        "EMP006",
+        "EMP004"
+      ],
+      "cost": 3900.0,
+      "efficiency_score": 80,
+      "ai_attribution": {
+        "project_id": "P10",
+        "project_name": "Data Warehouse Upgrade",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-08-08T13:00:00Z"
+    },
+    {
+      "id": "M021",
+      "calendar_event_id": "evt_m021_1772699400",
+      "title": "AI Cost Intelligence Engine - Sprint Planning",
+      "description": "Discuss and align on details regarding AI Cost Intelligence Engine - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-08-07T14:00:00Z",
+      "end_time": "2026-08-07T15:00:00Z",
+      "duration_hours": 1.0,
+      "organizer": "EMP010",
+      "attendees": [
+        "EMP010",
+        "EMP009",
+        "EMP018"
+      ],
+      "cost": 3500.0,
+      "efficiency_score": 90,
+      "ai_attribution": {
+        "project_id": "P01",
+        "project_name": "AI Cost Intelligence Engine",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-08-05T14:00:00Z"
+    },
+    {
+      "id": "M022",
+      "calendar_event_id": "evt_m022_1773048600",
+      "title": "Customer Analytics Dashboard - Sprint Planning",
+      "description": "Discuss and align on details regarding Customer Analytics Dashboard - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-08-11T15:00:00Z",
+      "end_time": "2026-08-11T15:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP020",
+      "attendees": [
+        "EMP020",
+        "EMP010"
+      ],
+      "cost": 1250.0,
+      "efficiency_score": 100,
+      "ai_attribution": {
+        "project_id": "P02",
+        "project_name": "Customer Analytics Dashboard",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-08-09T15:00:00Z"
+    },
+    {
+      "id": "M023",
+      "calendar_event_id": "evt_m023_1773397800",
+      "title": "HR Automation Platform - Sprint Planning",
+      "description": "Discuss and align on details regarding HR Automation Platform - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-08-15T16:00:00Z",
+      "end_time": "2026-08-15T16:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP010",
+      "attendees": [
+        "EMP010",
+        "EMP007",
+        "EMP015",
+        "EMP011",
+        "EMP001"
+      ],
+      "cost": 2250.0,
+      "efficiency_score": 95,
+      "ai_attribution": {
+        "project_id": "P03",
+        "project_name": "HR Automation Platform",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-08-13T16:00:00Z"
+    },
+    {
+      "id": "M024",
+      "calendar_event_id": "evt_m024_1773718200",
+      "title": "Mobile Banking App - Sprint Planning",
+      "description": "Discuss and align on details regarding Mobile Banking App - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-08-19T09:00:00Z",
+      "end_time": "2026-08-19T10:00:00Z",
+      "duration_hours": 1.0,
+      "organizer": "EMP010",
+      "attendees": [
+        "EMP010",
+        "EMP003",
+        "EMP008"
+      ],
+      "cost": 2600.0,
+      "efficiency_score": 90,
+      "ai_attribution": {
+        "project_id": "P04",
+        "project_name": "Mobile Banking App",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-08-17T09:00:00Z"
+    },
+    {
+      "id": "M025",
+      "calendar_event_id": "evt_m025_1774067400",
+      "title": "Cloud Migration Initiative - Sprint Planning",
+      "description": "Discuss and align on details regarding Cloud Migration Initiative - Sprint Planning. Set actions and deadlines.",
+      "start_time": "2026-08-23T10:00:00Z",
+      "end_time": "2026-08-23T11:00:00Z",
+      "duration_hours": 1.0,
+      "organizer": "EMP018",
+      "attendees": [
+        "EMP018",
+        "EMP005",
+        "EMP007",
+        "EMP015",
+        "EMP008"
+      ],
+      "cost": 4800.0,
+      "efficiency_score": 85,
+      "ai_attribution": {
+        "project_id": "P05",
+        "project_name": "Cloud Migration Initiative",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-08-21T10:00:00Z"
+    },
+    {
+      "id": "M026",
+      "calendar_event_id": "evt_m026_1774416600",
+      "title": "Website Revamp - Status Update",
+      "description": "Discuss and align on details regarding Website Revamp - Status Update. Set actions and deadlines.",
+      "start_time": "2026-08-27T11:00:00Z",
+      "end_time": "2026-08-27T11:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP018",
+      "attendees": [
+        "EMP018",
+        "EMP013",
+        "EMP014",
+        "EMP012",
+        "EMP016"
+      ],
+      "cost": 2400.0,
+      "efficiency_score": 95,
+      "ai_attribution": {
+        "project_id": "P07",
+        "project_name": "Website Revamp",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-08-25T11:00:00Z"
+    },
+    {
+      "id": "M027",
+      "calendar_event_id": "evt_m027_1774765800",
+      "title": "Recruitment Optimization - Status Update",
+      "description": "Discuss and align on details regarding Recruitment Optimization - Status Update. Set actions and deadlines.",
+      "start_time": "2026-08-31T12:00:00Z",
+      "end_time": "2026-08-31T13:00:00Z",
+      "duration_hours": 1.0,
+      "organizer": "EMP018",
+      "attendees": [
+        "EMP018",
+        "EMP014"
+      ],
+      "cost": 2400.0,
+      "efficiency_score": 100,
+      "ai_attribution": {
+        "project_id": "P08",
+        "project_name": "Recruitment Optimization",
+        "confidence_score": 45,
+        "confidence_category": "Ambiguous",
+        "is_correct": true,
+        "status": "Needs Review"
+      },
+      "created_at": "2026-08-29T12:00:00Z"
+    },
+    {
+      "id": "M028",
+      "calendar_event_id": "evt_m028_1774510200",
+      "title": "Internal Training Program - Status Update",
+      "description": "Discuss and align on details regarding Internal Training Program - Status Update. Set actions and deadlines.",
+      "start_time": "2026-08-28T13:00:00Z",
+      "end_time": "2026-08-28T13:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP003",
+      "attendees": [
+        "EMP003",
+        "EMP005",
+        "EMP014",
+        "EMP015",
+        "EMP016"
+      ],
+      "cost": 1950.0,
+      "efficiency_score": 95,
+      "ai_attribution": {
+        "project_id": "P09",
+        "project_name": "Internal Training Program",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-08-26T13:00:00Z"
+    },
+    {
+      "id": "M029",
+      "calendar_event_id": "evt_m029_1774859400",
+      "title": "Data Warehouse Upgrade - Status Update",
+      "description": "Discuss and align on details regarding Data Warehouse Upgrade - Status Update. Set actions and deadlines.",
+      "start_time": "2026-09-01T14:00:00Z",
+      "end_time": "2026-09-01T14:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP005",
+      "attendees": [
+        "EMP005",
+        "EMP013",
+        "EMP017",
+        "EMP020"
+      ],
+      "cost": 1850.0,
+      "efficiency_score": 95,
+      "ai_attribution": {
+        "project_id": "P10",
+        "project_name": "Data Warehouse Upgrade",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-08-30T14:00:00Z"
+    },
+    {
+      "id": "M030",
+      "calendar_event_id": "evt_m030_1775208600",
+      "title": "AI Cost Intelligence Engine - Status Update",
+      "description": "Discuss and align on details regarding AI Cost Intelligence Engine - Status Update. Set actions and deadlines.",
+      "start_time": "2026-09-05T15:00:00Z",
+      "end_time": "2026-09-05T15:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP002",
+      "attendees": [
+        "EMP002",
+        "EMP009",
+        "EMP011",
+        "EMP006",
+        "EMP016"
+      ],
+      "cost": 2050.0,
+      "efficiency_score": 95,
+      "ai_attribution": {
+        "project_id": "P01",
+        "project_name": "AI Cost Intelligence Engine",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-09-03T15:00:00Z"
+    },
+    {
+      "id": "M031",
+      "calendar_event_id": "evt_m031_1775557800",
+      "title": "Customer Analytics Dashboard - Status Update",
+      "description": "Discuss and align on details regarding Customer Analytics Dashboard - Status Update. Set actions and deadlines.",
+      "start_time": "2026-09-09T16:00:00Z",
+      "end_time": "2026-09-09T17:00:00Z",
+      "duration_hours": 1.0,
+      "organizer": "EMP002",
+      "attendees": [
+        "EMP002",
+        "EMP001"
+      ],
+      "cost": 1600.0,
+      "efficiency_score": 100,
+      "ai_attribution": {
+        "project_id": "P02",
+        "project_name": "Customer Analytics Dashboard",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-09-07T16:00:00Z"
+    },
+    {
+      "id": "M032",
+      "calendar_event_id": "evt_m032_1775878200",
+      "title": "HR Automation Platform - Status Update",
+      "description": "Discuss and align on details regarding HR Automation Platform - Status Update. Set actions and deadlines.",
+      "start_time": "2026-09-13T09:00:00Z",
+      "end_time": "2026-09-13T10:30:00Z",
+      "duration_hours": 1.5,
+      "organizer": "EMP016",
+      "attendees": [
+        "EMP016",
+        "EMP018",
+        "EMP006",
+        "EMP003",
+        "EMP008"
+      ],
+      "cost": 6600.0,
+      "efficiency_score": 65,
+      "ai_attribution": {
+        "project_id": "P03",
+        "project_name": "HR Automation Platform",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-09-11T09:00:00Z"
+    },
+    {
+      "id": "M033",
+      "calendar_event_id": "evt_m033_1776227400",
+      "title": "Mobile Banking App - Status Update",
+      "description": "Discuss and align on details regarding Mobile Banking App - Status Update. Set actions and deadlines.",
+      "start_time": "2026-09-17T10:00:00Z",
+      "end_time": "2026-09-17T11:00:00Z",
+      "duration_hours": 1.0,
+      "organizer": "EMP012",
+      "attendees": [
+        "EMP012",
+        "EMP004",
+        "EMP009",
+        "EMP008",
+        "EMP003"
+      ],
+      "cost": 4400.0,
+      "efficiency_score": 85,
+      "ai_attribution": {
+        "project_id": "P04",
+        "project_name": "Mobile Banking App",
+        "confidence_score": 45,
+        "confidence_category": "Ambiguous",
+        "is_correct": true,
+        "status": "Needs Review"
+      },
+      "created_at": "2026-09-15T10:00:00Z"
+    },
+    {
+      "id": "M034",
+      "calendar_event_id": "evt_m034_1776576600",
+      "title": "Cloud Migration Initiative - Status Update",
+      "description": "Discuss and align on details regarding Cloud Migration Initiative - Status Update. Set actions and deadlines.",
+      "start_time": "2026-09-21T11:00:00Z",
+      "end_time": "2026-09-21T11:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP016",
+      "attendees": [
+        "EMP016",
+        "EMP006",
+        "EMP007"
+      ],
+      "cost": 1050.0,
+      "efficiency_score": 100,
+      "ai_attribution": {
+        "project_id": "P05",
+        "project_name": "Cloud Migration Initiative",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-09-19T11:00:00Z"
+    },
+    {
+      "id": "M035",
+      "calendar_event_id": "evt_m035_1776321000",
+      "title": "Sales Forecasting Engine - Status Update",
+      "description": "Discuss and align on details regarding Sales Forecasting Engine - Status Update. Set actions and deadlines.",
+      "start_time": "2026-09-18T12:00:00Z",
+      "end_time": "2026-09-18T13:00:00Z",
+      "duration_hours": 1.0,
+      "organizer": "EMP003",
+      "attendees": [
+        "EMP003",
+        "EMP016"
+      ],
+      "cost": 1300.0,
+      "efficiency_score": 100,
+      "ai_attribution": {
+        "project_id": "P06",
+        "project_name": "Sales Forecasting Engine",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-09-16T12:00:00Z"
+    },
+    {
+      "id": "M036",
+      "calendar_event_id": "evt_m036_1776670200",
+      "title": "Website Revamp - Status Update",
+      "description": "Discuss and align on details regarding Website Revamp - Status Update. Set actions and deadlines.",
+      "start_time": "2026-09-22T13:00:00Z",
+      "end_time": "2026-09-22T14:00:00Z",
+      "duration_hours": 1.0,
+      "organizer": "EMP007",
+      "attendees": [
+        "EMP007",
+        "EMP004"
+      ],
+      "cost": 1600.0,
+      "efficiency_score": 100,
+      "ai_attribution": {
+        "project_id": "P07",
+        "project_name": "Website Revamp",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-09-20T13:00:00Z"
+    },
+    {
+      "id": "M037",
+      "calendar_event_id": "evt_m037_1777019400",
+      "title": "Recruitment Optimization - Status Update",
+      "description": "Discuss and align on details regarding Recruitment Optimization - Status Update. Set actions and deadlines.",
+      "start_time": "2026-09-26T14:00:00Z",
+      "end_time": "2026-09-26T15:30:00Z",
+      "duration_hours": 1.5,
+      "organizer": "EMP015",
+      "attendees": [
+        "EMP015",
+        "EMP012",
+        "EMP005"
+      ],
+      "cost": 4050.0,
+      "efficiency_score": 80,
+      "ai_attribution": {
+        "project_id": "P08",
+        "project_name": "Recruitment Optimization",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-09-24T14:00:00Z"
+    },
+    {
+      "id": "M038",
+      "calendar_event_id": "evt_m038_1777368600",
+      "title": "Internal Training Program - Status Update",
+      "description": "Discuss and align on details regarding Internal Training Program - Status Update. Set actions and deadlines.",
+      "start_time": "2026-09-30T15:00:00Z",
+      "end_time": "2026-09-30T15:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP003",
+      "attendees": [
+        "EMP003",
+        "EMP011",
+        "EMP014",
+        "EMP015"
+      ],
+      "cost": 1800.0,
+      "efficiency_score": 95,
+      "ai_attribution": {
+        "project_id": "P09",
+        "project_name": "Internal Training Program",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-09-28T15:00:00Z"
+    },
+    {
+      "id": "M039",
+      "calendar_event_id": "evt_m039_1777717800",
+      "title": "Data Warehouse Upgrade - Status Update",
+      "description": "Discuss and align on details regarding Data Warehouse Upgrade - Status Update. Set actions and deadlines.",
+      "start_time": "2026-10-04T16:00:00Z",
+      "end_time": "2026-10-04T16:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP010",
+      "attendees": [
+        "EMP010",
+        "EMP001"
+      ],
+      "cost": 900.0,
+      "efficiency_score": 100,
+      "ai_attribution": {
+        "project_id": "P10",
+        "project_name": "Data Warehouse Upgrade",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-10-02T16:00:00Z"
+    },
+    {
+      "id": "M040",
+      "calendar_event_id": "evt_m040_1778038200",
+      "title": "AI Cost Intelligence Engine - Status Update",
+      "description": "Discuss and align on details regarding AI Cost Intelligence Engine - Status Update. Set actions and deadlines.",
+      "start_time": "2026-10-08T09:00:00Z",
+      "end_time": "2026-10-08T10:30:00Z",
+      "duration_hours": 1.5,
+      "organizer": "EMP012",
+      "attendees": [
+        "EMP012",
+        "EMP007",
+        "EMP010"
+      ],
+      "cost": 4200.0,
+      "efficiency_score": 80,
+      "ai_attribution": {
+        "project_id": "P01",
+        "project_name": "AI Cost Intelligence Engine",
+        "confidence_score": 98,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-10-06T09:00:00Z"
+    },
+    {
+      "id": "M041",
+      "calendar_event_id": "evt_m041_1778387400",
+      "title": "Weekly Sync",
+      "description": "Discuss and align on details regarding Weekly Sync. Set actions and deadlines.",
+      "start_time": "2026-10-12T10:00:00Z",
+      "end_time": "2026-10-12T10:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP015",
+      "attendees": [
+        "EMP015",
+        "EMP010",
+        "EMP017"
+      ],
+      "cost": 1200.0,
+      "efficiency_score": 100,
+      "ai_attribution": {
+        "project_id": "P01",
+        "project_name": "AI Cost Intelligence Engine",
+        "confidence_score": 45,
+        "confidence_category": "Ambiguous",
+        "is_correct": true,
+        "status": "Needs Review"
+      },
+      "created_at": "2026-10-10T10:00:00Z"
+    },
+    {
+      "id": "M042",
+      "calendar_event_id": "evt_m042_1778131800",
+      "title": "General Discussion",
+      "description": "Discuss and align on details regarding General Discussion. Set actions and deadlines.",
+      "start_time": "2026-10-09T11:00:00Z",
+      "end_time": "2026-10-09T11:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP009",
+      "attendees": [
+        "EMP009",
+        "EMP004"
+      ],
+      "cost": 900.0,
+      "efficiency_score": 100,
+      "ai_attribution": {
+        "project_id": "P01",
+        "project_name": "AI Cost Intelligence Engine",
+        "confidence_score": 70,
+        "confidence_category": "Medium",
+        "is_correct": false,
+        "status": "Needs Review"
+      },
+      "created_at": "2026-10-07T11:00:00Z"
+    },
+    {
+      "id": "M043",
+      "calendar_event_id": "evt_m043_1778481000",
+      "title": "Project Review",
+      "description": "Discuss and align on details regarding Project Review. Set actions and deadlines.",
+      "start_time": "2026-10-13T12:00:00Z",
+      "end_time": "2026-10-13T13:30:00Z",
+      "duration_hours": 1.5,
+      "organizer": "EMP005",
+      "attendees": [
+        "EMP005",
+        "EMP008",
+        "EMP004"
+      ],
+      "cost": 3600.0,
+      "efficiency_score": 80,
+      "ai_attribution": {
+        "project_id": "P01",
+        "project_name": "AI Cost Intelligence Engine",
+        "confidence_score": 70,
+        "confidence_category": "Medium",
+        "is_correct": false,
+        "status": "Needs Review"
+      },
+      "created_at": "2026-10-11T12:00:00Z"
+    },
+    {
+      "id": "M044",
+      "calendar_event_id": "evt_m044_1778830200",
+      "title": "Team Alignment",
+      "description": "Discuss and align on details regarding Team Alignment. Set actions and deadlines.",
+      "start_time": "2026-10-17T13:00:00Z",
+      "end_time": "2026-10-17T13:30:00Z",
+      "duration_hours": 0.5,
+      "organizer": "EMP014",
+      "attendees": [
+        "EMP014",
+        "EMP013",
+        "EMP011"
+      ],
+      "cost": 1400.0,
+      "efficiency_score": 100,
+      "ai_attribution": {
+        "project_id": "P01",
+        "project_name": "AI Cost Intelligence Engine",
+        "confidence_score": 80,
+        "confidence_category": "High",
+        "is_correct": false,
+        "status": "Needs Review"
+      },
+      "created_at": "2026-10-15T13:00:00Z"
+    },
+    {
+      "id": "M045",
+      "calendar_event_id": "evt_m045_1779179400",
+      "title": "Planning Session",
+      "description": "Discuss and align on details regarding Planning Session. Set actions and deadlines.",
+      "start_time": "2026-10-21T14:00:00Z",
+      "end_time": "2026-10-21T15:30:00Z",
+      "duration_hours": 1.5,
+      "organizer": "EMP012",
+      "attendees": [
+        "EMP012",
+        "EMP010",
+        "EMP018",
+        "EMP006",
+        "EMP004"
+      ],
+      "cost": 7650.0,
+      "efficiency_score": 65,
+      "ai_attribution": {
+        "project_id": "P01",
+        "project_name": "AI Cost Intelligence Engine",
+        "confidence_score": 70,
+        "confidence_category": "Medium",
+        "is_correct": false,
+        "status": "Needs Review"
+      },
+      "created_at": "2026-10-19T14:00:00Z"
+    },
+    {
+      "id": "M046",
+      "calendar_event_id": "47km7egaaef7i2h8luctnkf58g",
+      "title": "🚀 [Google-Invite] Join us for CS Instrument Jam | May 24th, 2026",
+      "description": "<p>Hello,</p><p>Hope you are well! Crowdsource by Google invites you to be a part of the launch of <b>CS Instrument Jam</b>, designed for STEM students to help Google AI master visual instrument reading and better understand physical, real-world tools through your imagery.</p><p><b>Action Required:</b></p><ul><li><p><b>Prepare your Workspace:</b> Plan to attend from a location with access to instruments that require manual reading (like wall clocks, measuring cups, weighing scales, or thermometers) that you can photograph.<i> Important: You must be able to photograph these instruments while they are being used, and the readings must be clear enough to be easily legible.</i></p></li><li><p><b>Tech Setup:</b> Ensure you have the <a href=\"https://play.google.com/store/apps/details?id=com.google.android.apps.village.boond&pcampaignid=web_share\" target=\"_blank\"><u>Crowdsource App</u></a> ready on your Android phone, a clean camera lens, and a full battery. You will be submitting live during the session!</p></li><li><p><b>RSVP:</b> Please respond to <u>this invite</u> to confirm your spot in this high-energy event.</p></li></ul><p><b>Why Participate:</b> While AI is highly advanced, it still struggles with reading everyday instruments like analog clocks. By participating, you’ll help AI master these real-world tools and significantly improve its visual intelligence. </p><p>This time, you will be competing with different colleges (all students from one college will form a single team). At the end of the campaign, we will crown the top college, and the winning team will receive exclusive Crowdsource Swag Kits! 🏆</p><p>We have structured this 90-minute session to include a team strategy phase, a live capture sprint, and a community showcase. We look forward to seeing the unique perspectives you bring to CS Instrument Jam.</p><p>Please RSVP on the calendar invite to confirm your participation. We are excited to host you!</p><p>Regards,<br>Team Crowdsource</p>",
+      "start_time": "2026-05-24T07:00:00Z",
+      "end_time": "2026-05-24T08:30:00Z",
+      "duration_hours": 1.5,
+      "organizer": "EMP009",
+      "attendees": [
+        "EMP009",
+        "EMP010",
+        "EMP011",
+        "EMP012"
+      ],
+      "cost": 6000.0,
+      "efficiency_score": 65,
+      "ai_attribution": {
+        "project_id": "P01",
+        "project_name": "AI Cost Intelligence Engine",
+        "confidence_score": 85,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-06-13T09:26:31.508768Z"
+    },
+    {
+      "id": "M047",
+      "calendar_event_id": "c5gj6d1icgs3gb9pc9ij8b9kcdj36bb174r3gb9k74om8opk64ojge1p6s",
+      "title": "Meeting at Rosa",
+      "description": "",
+      "start_time": "2026-06-27T03:30:00Z",
+      "end_time": "2026-06-27T04:30:00Z",
+      "duration_hours": 1.0,
+      "organizer": "EMP009",
+      "attendees": [
+        "EMP009",
+        "EMP010",
+        "EMP011",
+        "EMP012"
+      ],
+      "cost": 4000.0,
+      "efficiency_score": 85,
+      "ai_attribution": {
+        "project_id": "P01",
+        "project_name": "AI Cost Intelligence Engine",
+        "confidence_score": 70,
+        "confidence_category": "Medium",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-06-13T09:26:37.447587Z"
+    },
+    {
+      "id": "M048",
+      "calendar_event_id": "ccp68dr46ssm8bb565ijcb9k6grm2b9ocksm8b9j68om6cpl6li3gc1nco",
+      "title": "Assam",
+      "description": "",
+      "start_time": "2026-06-30T09:30:00Z",
+      "end_time": "2026-06-30T10:30:00Z",
+      "duration_hours": 1.0,
+      "organizer": "EMP009",
+      "attendees": [
+        "EMP009",
+        "EMP010",
+        "EMP011",
+        "EMP012"
+      ],
+      "cost": 4000.0,
+      "efficiency_score": 85,
+      "ai_attribution": {
+        "project_id": "P01",
+        "project_name": "AI Cost Intelligence Engine",
+        "confidence_score": 85,
+        "confidence_category": "High",
+        "is_correct": true,
+        "status": "Correct"
+      },
+      "created_at": "2026-06-13T09:28:08.698736Z"
+    }
+  ],
+  "historical_costs": [
+    {
+      "project_id": "P01",
+      "month": "Jan 2026",
+      "cost": 40000
+    },
+    {
+      "project_id": "P01",
+      "month": "Feb 2026",
+      "cost": 60000
+    },
+    {
+      "project_id": "P01",
+      "month": "Mar 2026",
+      "cost": 80000
+    },
+    {
+      "project_id": "P01",
+      "month": "Apr 2026",
+      "cost": 70000
+    },
+    {
+      "project_id": "P01",
+      "month": "May 2026",
+      "cost": 90000
+    },
+    {
+      "project_id": "P01",
+      "month": "Jun 2026",
+      "cost": 60000
+    },
+    {
+      "project_id": "P02",
+      "month": "Jan 2026",
+      "cost": 80000
+    },
+    {
+      "project_id": "P02",
+      "month": "Feb 2026",
+      "cost": 90000
+    },
+    {
+      "project_id": "P02",
+      "month": "Mar 2026",
+      "cost": 110000
+    },
+    {
+      "project_id": "P02",
+      "month": "Apr 2026",
+      "cost": 100000
+    },
+    {
+      "project_id": "P02",
+      "month": "May 2026",
+      "cost": 120000
+    },
+    {
+      "project_id": "P02",
+      "month": "Jun 2026",
+      "cost": 120000
+    },
+    {
+      "project_id": "P03",
+      "month": "Jan 2026",
+      "cost": 30000
+    },
+    {
+      "project_id": "P03",
+      "month": "Feb 2026",
+      "cost": 40000
+    },
+    {
+      "project_id": "P03",
+      "month": "Mar 2026",
+      "cost": 60000
+    },
+    {
+      "project_id": "P03",
+      "month": "Apr 2026",
+      "cost": 50000
+    },
+    {
+      "project_id": "P03",
+      "month": "May 2026",
+      "cost": 70000
+    },
+    {
+      "project_id": "P03",
+      "month": "Jun 2026",
+      "cost": 50000
+    },
+    {
+      "project_id": "P04",
+      "month": "Jan 2026",
+      "cost": 60000
+    },
+    {
+      "project_id": "P04",
+      "month": "Feb 2026",
+      "cost": 75000
+    },
+    {
+      "project_id": "P04",
+      "month": "Mar 2026",
+      "cost": 90000
+    },
+    {
+      "project_id": "P04",
+      "month": "Apr 2026",
+      "cost": 85000
+    },
+    {
+      "project_id": "P04",
+      "month": "May 2026",
+      "cost": 100000
+    },
+    {
+      "project_id": "P04",
+      "month": "Jun 2026",
+      "cost": 90000
+    },
+    {
+      "project_id": "P05",
+      "month": "Jan 2026",
+      "cost": 100000
+    },
+    {
+      "project_id": "P05",
+      "month": "Feb 2026",
+      "cost": 120000
+    },
+    {
+      "project_id": "P05",
+      "month": "Mar 2026",
+      "cost": 140000
+    },
+    {
+      "project_id": "P05",
+      "month": "Apr 2026",
+      "cost": 130000
+    },
+    {
+      "project_id": "P05",
+      "month": "May 2026",
+      "cost": 160000
+    },
+    {
+      "project_id": "P05",
+      "month": "Jun 2026",
+      "cost": 160000
+    },
+    {
+      "project_id": "P06",
+      "month": "Feb 2026",
+      "cost": 30000
+    },
+    {
+      "project_id": "P06",
+      "month": "Mar 2026",
+      "cost": 45000
+    },
+    {
+      "project_id": "P06",
+      "month": "Apr 2026",
+      "cost": 40000
+    },
+    {
+      "project_id": "P06",
+      "month": "May 2026",
+      "cost": 55000
+    },
+    {
+      "project_id": "P06",
+      "month": "Jun 2026",
+      "cost": 30000
+    },
+    {
+      "project_id": "P07",
+      "month": "Feb 2026",
+      "cost": 40000
+    },
+    {
+      "project_id": "P07",
+      "month": "Mar 2026",
+      "cost": 50000
+    },
+    {
+      "project_id": "P07",
+      "month": "Apr 2026",
+      "cost": 45000
+    },
+    {
+      "project_id": "P07",
+      "month": "May 2026",
+      "cost": 65000
+    },
+    {
+      "project_id": "P07",
+      "month": "Jun 2026",
+      "cost": 50000
+    },
+    {
+      "project_id": "P08",
+      "month": "Feb 2026",
+      "cost": 20000
+    },
+    {
+      "project_id": "P08",
+      "month": "Mar 2026",
+      "cost": 30000
+    },
+    {
+      "project_id": "P08",
+      "month": "Apr 2026",
+      "cost": 25000
+    },
+    {
+      "project_id": "P08",
+      "month": "May 2026",
+      "cost": 45000
+    },
+    {
+      "project_id": "P08",
+      "month": "Jun 2026",
+      "cost": 30000
+    },
+    {
+      "project_id": "P09",
+      "month": "Mar 2026",
+      "cost": 20000
+    },
+    {
+      "project_id": "P09",
+      "month": "Apr 2026",
+      "cost": 25000
+    },
+    {
+      "project_id": "P09",
+      "month": "May 2026",
+      "cost": 35000
+    },
+    {
+      "project_id": "P09",
+      "month": "Jun 2026",
+      "cost": 20000
+    },
+    {
+      "project_id": "P10",
+      "month": "Mar 2026",
+      "cost": 70000
+    },
+    {
+      "project_id": "P10",
+      "month": "Apr 2026",
+      "cost": 85000
+    },
+    {
+      "project_id": "P10",
+      "month": "May 2026",
+      "cost": 110000
+    },
+    {
+      "project_id": "P10",
+      "month": "Jun 2026",
+      "cost": 190000
+    }
+  ],
+  "forecasts": [
+    {
+      "project_id": "P01",
+      "predicted_cost": 550000,
+      "burn_rate_monthly": 85000,
+      "risk_level": "Low",
+      "confidence": 92,
+      "days_to_exhaustion": null
+    },
+    {
+      "project_id": "P02",
+      "predicted_cost": 720000,
+      "burn_rate_monthly": 120000,
+      "risk_level": "High",
+      "confidence": 88,
+      "days_to_exhaustion": 0
+    },
+    {
+      "project_id": "P03",
+      "predicted_cost": 420000,
+      "burn_rate_monthly": 60000,
+      "risk_level": "Low",
+      "confidence": 90,
+      "days_to_exhaustion": null
+    },
+    {
+      "project_id": "P04",
+      "predicted_cost": 750000,
+      "burn_rate_monthly": 95000,
+      "risk_level": "Medium",
+      "confidence": 85,
+      "days_to_exhaustion": 95
+    },
+    {
+      "project_id": "P05",
+      "predicted_cost": 970000,
+      "burn_rate_monthly": 160000,
+      "risk_level": "High",
+      "confidence": 94,
+      "days_to_exhaustion": 0
+    },
+    {
+      "project_id": "P06",
+      "predicted_cost": 450000,
+      "burn_rate_monthly": 45000,
+      "risk_level": "Low",
+      "confidence": 89,
+      "days_to_exhaustion": null
+    },
+    {
+      "project_id": "P07",
+      "predicted_cost": 310000,
+      "burn_rate_monthly": 55000,
+      "risk_level": "Medium",
+      "confidence": 84,
+      "days_to_exhaustion": 27
+    },
+    {
+      "project_id": "P08",
+      "predicted_cost": 290000,
+      "burn_rate_monthly": 35000,
+      "risk_level": "Low",
+      "confidence": 91,
+      "days_to_exhaustion": null
+    },
+    {
+      "project_id": "P09",
+      "predicted_cost": 170000,
+      "burn_rate_monthly": 25000,
+      "risk_level": "Low",
+      "confidence": 93,
+      "days_to_exhaustion": null
+    },
+    {
+      "project_id": "P10",
+      "predicted_cost": 580000,
+      "burn_rate_monthly": 125000,
+      "risk_level": "High",
+      "confidence": 90,
+      "days_to_exhaustion": 0
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "A001",
+      "project_id": "P01",
+      "project_name": "AI Cost Intelligence Engine",
+      "severity": "Critical",
+      "type": "Budget Overrun",
+      "description": "Project cost ₹48,800.0 has exceeded the allocated budget of ₹30,000 by 62.7%.",
+      "created_at": "2026-06-13T12:00:00Z"
+    },
+    {
+      "id": "A002",
+      "project_id": "P04",
+      "project_name": "Mobile Banking App",
+      "severity": "Medium",
+      "type": "Budget Overrun",
+      "description": "Project cost ₹16,300.0 has exceeded the allocated budget of ₹15,000 by 8.7%.",
+      "created_at": "2026-06-13T12:00:00Z"
+    },
+    {
+      "id": "A003",
+      "project_id": "P10",
+      "project_name": "Data Warehouse Upgrade",
+      "severity": "High",
+      "type": "Budget Overrun",
+      "description": "Project cost ₹13,550.0 has exceeded the allocated budget of ₹12,000 by 12.9%.",
+      "created_at": "2026-06-13T12:00:00Z"
+    },
+    {
+      "id": "A004",
+      "project_id": "P02",
+      "project_name": "Customer Analytics Dashboard",
+      "severity": "Medium",
+      "type": "Excessive Meeting Cost",
+      "description": "Meeting 'Customer Analytics Dashboard - Sprint Planning' (M002) generated an excessive cost of ₹7,200.0 due to 5 attendees.",
+      "created_at": "2026-06-13T11:00:00Z"
+    },
+    {
+      "id": "A005",
+      "project_id": "P04",
+      "project_name": "Mobile Banking App",
+      "severity": "Medium",
+      "type": "Excessive Meeting Cost",
+      "description": "Meeting 'Mobile Banking App - Sprint Planning' (M004) generated an excessive cost of ₹6,600.0 due to 4 attendees.",
+      "created_at": "2026-06-21T13:00:00Z"
+    },
+    {
+      "id": "A006",
+      "project_id": "P10",
+      "project_name": "Data Warehouse Upgrade",
+      "severity": "Medium",
+      "type": "Excessive Meeting Cost",
+      "description": "Meeting 'Data Warehouse Upgrade - Sprint Planning' (M010) generated an excessive cost of ₹6,900.0 due to 5 attendees.",
+      "created_at": "2026-07-08T11:00:00Z"
+    },
+    {
+      "id": "A007",
+      "project_id": "P01",
+      "project_name": "AI Cost Intelligence Engine",
+      "severity": "Medium",
+      "type": "Excessive Meeting Cost",
+      "description": "Meeting 'AI Cost Intelligence Engine - Sprint Planning' (M011) generated an excessive cost of ₹6,300.0 due to 5 attendees.",
+      "created_at": "2026-07-12T12:00:00Z"
+    },
+    {
+      "id": "A008",
+      "project_id": "P04",
+      "project_name": "Mobile Banking App",
+      "severity": "High",
+      "type": "Unknown Attribution",
+      "description": "Meeting 'Mobile Banking App - Sprint Planning' (M014) was attributed to Mobile Banking App with low confidence (45%).",
+      "created_at": "2026-07-17T15:00:00Z"
+    },
+    {
+      "id": "A009",
+      "project_id": "P05",
+      "project_name": "Cloud Migration Initiative",
+      "severity": "Medium",
+      "type": "Excessive Meeting Cost",
+      "description": "Meeting 'Cloud Migration Initiative - Sprint Planning' (M015) generated an excessive cost of ₹6,300.0 due to 5 attendees.",
+      "created_at": "2026-07-21T16:00:00Z"
+    },
+    {
+      "id": "A010",
+      "project_id": "P06",
+      "project_name": "Sales Forecasting Engine",
+      "severity": "Medium",
+      "type": "Excessive Meeting Cost",
+      "description": "Meeting 'Sales Forecasting Engine - Sprint Planning' (M016) generated an excessive cost of ₹6,300.0 due to 5 attendees.",
+      "created_at": "2026-07-25T09:00:00Z"
+    },
+    {
+      "id": "A011",
+      "project_id": "P09",
+      "project_name": "Internal Training Program",
+      "severity": "High",
+      "type": "Unknown Attribution",
+      "description": "Meeting 'Internal Training Program - Sprint Planning' (M019) was attributed to Internal Training Program with low confidence (45%).",
+      "created_at": "2026-08-06T12:00:00Z"
+    },
+    {
+      "id": "A012",
+      "project_id": "P09",
+      "project_name": "Internal Training Program",
+      "severity": "Medium",
+      "type": "Excessive Meeting Cost",
+      "description": "Meeting 'Internal Training Program - Sprint Planning' (M019) generated an excessive cost of ₹7,350.0 due to 5 attendees.",
+      "created_at": "2026-08-06T12:00:00Z"
+    },
+    {
+      "id": "A013",
+      "project_id": "P08",
+      "project_name": "Recruitment Optimization",
+      "severity": "High",
+      "type": "Unknown Attribution",
+      "description": "Meeting 'Recruitment Optimization - Status Update' (M027) was attributed to Recruitment Optimization with low confidence (45%).",
+      "created_at": "2026-08-31T12:00:00Z"
+    },
+    {
+      "id": "A014",
+      "project_id": "P03",
+      "project_name": "HR Automation Platform",
+      "severity": "Medium",
+      "type": "Excessive Meeting Cost",
+      "description": "Meeting 'HR Automation Platform - Status Update' (M032) generated an excessive cost of ₹6,600.0 due to 5 attendees.",
+      "created_at": "2026-09-13T09:00:00Z"
+    },
+    {
+      "id": "A015",
+      "project_id": "P04",
+      "project_name": "Mobile Banking App",
+      "severity": "High",
+      "type": "Unknown Attribution",
+      "description": "Meeting 'Mobile Banking App - Status Update' (M033) was attributed to Mobile Banking App with low confidence (45%).",
+      "created_at": "2026-09-17T10:00:00Z"
+    },
+    {
+      "id": "A016",
+      "project_id": "P01",
+      "project_name": "AI Cost Intelligence Engine",
+      "severity": "High",
+      "type": "Unknown Attribution",
+      "description": "Meeting 'Weekly Sync' (M041) was attributed to AI Cost Intelligence Engine with low confidence (45%).",
+      "created_at": "2026-10-12T10:00:00Z"
+    },
+    {
+      "id": "A017",
+      "project_id": "P01",
+      "project_name": "AI Cost Intelligence Engine",
+      "severity": "Medium",
+      "type": "Excessive Meeting Cost",
+      "description": "Meeting 'Planning Session' (M045) generated an excessive cost of ₹7,650.0 due to 5 attendees.",
+      "created_at": "2026-10-21T14:00:00Z"
+    },
+    {
+      "id": "A018",
+      "project_id": "P01",
+      "project_name": "AI Cost Intelligence Engine",
+      "severity": "Medium",
+      "type": "Excessive Meeting Cost",
+      "description": "Meeting '🚀 [Google-Invite] Join us for CS Instrument Jam | May 24th, 2026' (M046) generated an excessive cost of ₹6,000.0 due to 4 attendees.",
+      "created_at": "2026-05-24T07:00:00Z"
+    }
+  ],
+  "insights": [
+    "Total organizational meeting expenditure stands at 147,500 INR across 45 sync events.",
+    "The 'AI/Data Science' department accounts for the highest meeting costs at 43,900 INR.",
+    "The 'Management' department maintains the most cost-efficient footprint at 12,500 INR.",
+    "Meeting 'Planning Session' is the single most expensive sync, costing 7,650 INR with 5 participants.",
+    "Project 'AI Cost Intelligence Engine' has the highest frequency of reviews, logging 10 sessions.",
+    "Proactive review of all project budgets is recommended to limit cost overrun exposures.",
+    "Shortening average meeting duration by 15 minutes is projected to save up to 12% in workforce cost.",
+    "Flagging low-confidence project attributions could resolve up to 15% of cost discrepancies.",
+    "Keeping meeting attendee counts below 5 is recommended to sustain healthy efficiency ratings.",
+    "Over 35% of all meetings log 5 or more attendees, leading to scheduling overhead."
+  ],
+  "metrics": {
+    "attribution_accuracy": 91.11,
+    "ambiguous_meetings_flagged": 5,
+    "budget_overruns": 3,
+    "total_cost": 161500.0
+  },
+  "applied_insights": [
+    "Shortening average meeting duration by 15 minutes is projected to save up to 12% in workforce cost.",
+    "Adjusting the duration of status update meetings from 1.5 hours to 1 hour could save INR 3150.0 per meeting, as the current cost is INR 4200.0 for a 1.5-hour meeting."
+  ]
+}
