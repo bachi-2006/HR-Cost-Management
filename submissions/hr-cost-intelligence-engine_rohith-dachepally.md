@@ -4,10 +4,10 @@ HR Cost Intelligence Engine
 ---
 
 ## Attendee Details
-**Name:** Rohith Sharma  
-**GitHub Username:** your-github-username  
-**LinkedIn Profile:** your-linkedin-profile-link  
-**GitHub Project Repository:** your-project-repository-link
+**Name:** Rohith Dachepally  
+**GitHub Username:** bachi-2006  
+**LinkedIn Profile:** linkedin.com/in/rohith-dachepally  
+**GitHub Project Repository:** https://github.com/bachi-2006/reacthyd-project.git
 
 ---
 
