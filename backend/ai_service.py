@@ -1,11 +1,22 @@
 import json
 from openai import OpenAI
 
-client = OpenAI(
-  base_url = "https://integrate.api.nvidia.com/v1",
-  api_key = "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",
-  timeout = 1.5
+import os
+
+NVIDIA_API_KEY = os.getenv("NVIDIA_API_KEY", "")
+NEMOTRON_MODEL = os.getenv(
+    "NEMOTRON_MODEL", "nvidia/llama-3.1-nemotron-nano-8b-v1"
 )
+
+client = OpenAI(
+  base_url = os.getenv("NVIDIA_BASE_URL", "https://integrate.api.nvidia.com/v1"),
+  api_key = NVIDIA_API_KEY,
+  timeout = float(os.getenv("AI_TIMEOUT_SECS", "1.5")),
+)
+
+if not NVIDIA_API_KEY:
+    print("Warning: NVIDIA_API_KEY is not set. LLM attribution will fall back.")
+
 
 def attribute_meeting_with_ai(meeting, projects):
     """
@@ -76,12 +87,13 @@ Respond ONLY with a raw JSON object (no markdown, no backticks, no comments). Th
 """
     try:
         completion = client.chat.completions.create(
-          model="nvidia/llama-3.1-nemotron-nano-8b-v1",
+          model=NEMOTRON_MODEL,
           messages=[{"role": "user", "content": prompt}],
           temperature=0.1,
           max_tokens=256,
-          timeout=1.5
+          timeout=float(os.getenv("AI_TIMEOUT_SECS", "1.5"))
         )
+
         
         response_text = completion.choices[0].message.content.strip()
         
@@ -143,12 +155,13 @@ Respond ONLY with a raw JSON list of strings (no markdown, no backticks, no code
 """
     try:
         completion = client.chat.completions.create(
-          model="nvidia/llama-3.1-nemotron-nano-8b-v1",
+          model=NEMOTRON_MODEL,
           messages=[{"role": "user", "content": prompt}],
           temperature=0.3,
           max_tokens=512,
-          timeout=2.0
+          timeout=float(os.getenv("AI_TIMEOUT_SECS", "2.0"))
         )
+
         
         response_text = completion.choices[0].message.content.strip()
         
@@ -222,12 +235,13 @@ Respond ONLY with a raw JSON list of strings (no markdown, no backticks, no code
 """
     try:
         completion = client.chat.completions.create(
-          model="nvidia/llama-3.1-nemotron-nano-8b-v1",
+          model=NEMOTRON_MODEL,
           messages=[{"role": "user", "content": prompt}],
           temperature=0.3,
           max_tokens=1024,
-          timeout=2.0
+          timeout=float(os.getenv("AI_TIMEOUT_SECS", "2.0"))
         )
+
         
         response_text = completion.choices[0].message.content.strip()
         if response_text.startswith("```json"):
@@ -316,12 +330,13 @@ Respond in 2-4 sentences. Be actionable and specific to the data provided. Do no
 
     try:
         completion = client.chat.completions.create(
-            model="nvidia/llama-3.1-nemotron-nano-8b-v1",
+            model=NEMOTRON_MODEL,
             messages=[{"role": "user", "content": prompt}],
             temperature=0.4,
             max_tokens=512,
-            timeout=3.0,
+            timeout=float(os.getenv("AI_TIMEOUT_SECS", "3.0")),
         )
+
         return completion.choices[0].message.content.strip()
     except Exception as e:
         print(f"Chat Error: {e}")
