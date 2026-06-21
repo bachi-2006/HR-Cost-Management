@@ -1,413 +1,347 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//AI Workforce Sync//mxm.dk//
-BEGIN:VEVENT
-SUMMARY:AI Cost Intelligence Engine - Sprint Planning
-DTSTART:20260609T100000Z
-DTEND:20260609T110000Z
-DESCRIPTION:Discuss and align on details regarding AI Cost Intelligence En
- gine - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost A
- ttribution]\nCalculated Cost: ₹4\,000.0\nEfficiency Score: 85/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Customer Analytics Dashboard - Sprint Planning
-DTSTART:20260613T110000Z
-DTEND:20260613T123000Z
-DESCRIPTION:Discuss and align on details regarding Customer Analytics Dash
- board - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost 
- Attribution]\nCalculated Cost: ₹7\,200.0\nEfficiency Score: 65/100
-END:VEVENT
+PRODID:-//EventPilot AI//EN
 BEGIN:VEVENT
 SUMMARY:HR Automation Platform - Sprint Planning
 DTSTART:20260617T120000Z
 DTEND:20260617T130000Z
-DESCRIPTION:Discuss and align on details regarding HR Automation Platform 
- - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attrib
- ution]\nCalculated Cost: ₹2\,500.0\nEfficiency Score: 100/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mobile Banking App - Sprint Planning
-DTSTART:20260621T130000Z
-DTEND:20260621T143000Z
-DESCRIPTION:Discuss and align on details regarding Mobile Banking App - Sp
- rint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attributio
- n]\nCalculated Cost: ₹6\,600.0\nEfficiency Score: 65/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cloud Migration Initiative - Sprint Planning
-DTSTART:20260625T140000Z
-DTEND:20260625T143000Z
-DESCRIPTION:Discuss and align on details regarding Cloud Migration Initiat
- ive - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost At
- tribution]\nCalculated Cost: ₹1\,150.0\nEfficiency Score: 100/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sales Forecasting Engine - Sprint Planning
-DTSTART:20260629T150000Z
-DTEND:20260629T153000Z
-DESCRIPTION:Discuss and align on details regarding Sales Forecasting Engin
- e - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attr
- ibution]\nCalculated Cost: ₹1\,500.0\nEfficiency Score: 100/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Website Revamp - Sprint Planning
-DTSTART:20260626T160000Z
-DTEND:20260626T170000Z
-DESCRIPTION:Discuss and align on details regarding Website Revamp - Sprint
-  Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\n
- Calculated Cost: ₹4\,200.0\nEfficiency Score: 85/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Recruitment Optimization - Sprint Planning
-DTSTART:20260630T090000Z
-DTEND:20260630T093000Z
-DESCRIPTION:Discuss and align on details regarding Recruitment Optimizatio
- n - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attr
- ibution]\nCalculated Cost: ₹2\,300.0\nEfficiency Score: 95/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Internal Training Program - Sprint Planning
-DTSTART:20260704T100000Z
-DTEND:20260704T103000Z
-DESCRIPTION:Discuss and align on details regarding Internal Training Progr
- am - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Att
- ribution]\nCalculated Cost: ₹1\,400.0\nEfficiency Score: 95/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Data Warehouse Upgrade - Sprint Planning
-DTSTART:20260708T110000Z
-DTEND:20260708T123000Z
-DESCRIPTION:Discuss and align on details regarding Data Warehouse Upgrade 
- - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attrib
- ution]\nCalculated Cost: ₹6\,900.0\nEfficiency Score: 65/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AI Cost Intelligence Engine - Sprint Planning
-DTSTART:20260712T120000Z
-DTEND:20260712T133000Z
-DESCRIPTION:Discuss and align on details regarding AI Cost Intelligence En
- gine - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost A
- ttribution]\nCalculated Cost: ₹6\,300.0\nEfficiency Score: 65/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Customer Analytics Dashboard - Sprint Planning
-DTSTART:20260716T130000Z
-DTEND:20260716T133000Z
-DESCRIPTION:Discuss and align on details regarding Customer Analytics Dash
- board - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost 
- Attribution]\nCalculated Cost: ₹950.0\nEfficiency Score: 100/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HR Automation Platform - Sprint Planning
-DTSTART:20260720T140000Z
-DTEND:20260720T150000Z
-DESCRIPTION:Discuss and align on details regarding HR Automation Platform 
- - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attrib
- ution]\nCalculated Cost: ₹3\,100.0\nEfficiency Score: 90/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mobile Banking App - Sprint Planning
-DTSTART:20260717T150000Z
-DTEND:20260717T163000Z
-DESCRIPTION:Discuss and align on details regarding Mobile Banking App - Sp
- rint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attributio
- n]\nCalculated Cost: ₹2\,700.0\nEfficiency Score: 80/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cloud Migration Initiative - Sprint Planning
-DTSTART:20260721T160000Z
-DTEND:20260721T173000Z
-DESCRIPTION:Discuss and align on details regarding Cloud Migration Initiat
- ive - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost At
- tribution]\nCalculated Cost: ₹6\,300.0\nEfficiency Score: 65/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sales Forecasting Engine - Sprint Planning
-DTSTART:20260725T090000Z
-DTEND:20260725T103000Z
-DESCRIPTION:Discuss and align on details regarding Sales Forecasting Engin
- e - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attr
- ibution]\nCalculated Cost: ₹6\,300.0\nEfficiency Score: 65/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Website Revamp - Sprint Planning
-DTSTART:20260729T100000Z
-DTEND:20260729T110000Z
-DESCRIPTION:Discuss and align on details regarding Website Revamp - Sprint
-  Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\n
- Calculated Cost: ₹3\,500.0\nEfficiency Score: 85/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Recruitment Optimization - Sprint Planning
-DTSTART:20260802T110000Z
-DTEND:20260802T113000Z
-DESCRIPTION:Discuss and align on details regarding Recruitment Optimizatio
- n - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attr
- ibution]\nCalculated Cost: ₹2\,050.0\nEfficiency Score: 95/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Internal Training Program - Sprint Planning
-DTSTART:20260806T120000Z
-DTEND:20260806T133000Z
-DESCRIPTION:Discuss and align on details regarding Internal Training Progr
- am - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Att
- ribution]\nCalculated Cost: ₹7\,350.0\nEfficiency Score: 65/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Data Warehouse Upgrade - Sprint Planning
-DTSTART:20260810T130000Z
-DTEND:20260810T143000Z
-DESCRIPTION:Discuss and align on details regarding Data Warehouse Upgrade 
- - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attrib
- ution]\nCalculated Cost: ₹3\,900.0\nEfficiency Score: 80/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AI Cost Intelligence Engine - Sprint Planning
-DTSTART:20260807T140000Z
-DTEND:20260807T150000Z
-DESCRIPTION:Discuss and align on details regarding AI Cost Intelligence En
- gine - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost A
- ttribution]\nCalculated Cost: ₹3\,500.0\nEfficiency Score: 90/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Customer Analytics Dashboard - Sprint Planning
-DTSTART:20260811T150000Z
-DTEND:20260811T153000Z
-DESCRIPTION:Discuss and align on details regarding Customer Analytics Dash
- board - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost 
- Attribution]\nCalculated Cost: ₹1\,250.0\nEfficiency Score: 100/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HR Automation Platform - Sprint Planning
-DTSTART:20260815T160000Z
-DTEND:20260815T163000Z
-DESCRIPTION:Discuss and align on details regarding HR Automation Platform 
- - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attrib
- ution]\nCalculated Cost: ₹2\,250.0\nEfficiency Score: 95/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mobile Banking App - Sprint Planning
-DTSTART:20260819T090000Z
-DTEND:20260819T100000Z
-DESCRIPTION:Discuss and align on details regarding Mobile Banking App - Sp
- rint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attributio
- n]\nCalculated Cost: ₹2\,600.0\nEfficiency Score: 90/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cloud Migration Initiative - Sprint Planning
-DTSTART:20260823T100000Z
-DTEND:20260823T110000Z
-DESCRIPTION:Discuss and align on details regarding Cloud Migration Initiat
- ive - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost At
- tribution]\nCalculated Cost: ₹4\,800.0\nEfficiency Score: 85/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Website Revamp - Status Update
-DTSTART:20260827T110000Z
-DTEND:20260827T113000Z
-DESCRIPTION:Discuss and align on details regarding Website Revamp - Status
-  Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCa
- lculated Cost: ₹2\,400.0\nEfficiency Score: 95/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Recruitment Optimization - Status Update
-DTSTART:20260831T120000Z
-DTEND:20260831T130000Z
-DESCRIPTION:Discuss and align on details regarding Recruitment Optimizatio
- n - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attrib
- ution]\nCalculated Cost: ₹2\,400.0\nEfficiency Score: 100/100
+DESCRIPTION:Discuss and align on details regarding HR Automation Platform - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹2\,500.0\nEfficiency Score: 100/100
+LOCATION:Google Meet / Virtual
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Internal Training Program - Status Update
 DTSTART:20260828T130000Z
 DTEND:20260828T133000Z
-DESCRIPTION:Discuss and align on details regarding Internal Training Progr
- am - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attri
- bution]\nCalculated Cost: ₹1\,950.0\nEfficiency Score: 95/100
+DESCRIPTION:Discuss and align on details regarding Internal Training Program - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹1\,950.0\nEfficiency Score: 95/100
+LOCATION:Google Meet / Virtual
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Data Warehouse Upgrade - Status Update
-DTSTART:20260901T140000Z
-DTEND:20260901T143000Z
-DESCRIPTION:Discuss and align on details regarding Data Warehouse Upgrade 
- - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribut
- ion]\nCalculated Cost: ₹1\,850.0\nEfficiency Score: 95/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AI Cost Intelligence Engine - Status Update
-DTSTART:20260905T150000Z
-DTEND:20260905T153000Z
-DESCRIPTION:Discuss and align on details regarding AI Cost Intelligence En
- gine - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Att
- ribution]\nCalculated Cost: ₹2\,050.0\nEfficiency Score: 95/100
+SUMMARY:HR Automation Platform - Sprint Planning
+DTSTART:20260720T140000Z
+DTEND:20260720T150000Z
+DESCRIPTION:Discuss and align on details regarding HR Automation Platform - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹3\,100.0\nEfficiency Score: 90/100
+LOCATION:Google Meet / Virtual
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Customer Analytics Dashboard - Status Update
 DTSTART:20260909T160000Z
 DTEND:20260909T170000Z
-DESCRIPTION:Discuss and align on details regarding Customer Analytics Dash
- board - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost At
- tribution]\nCalculated Cost: ₹1\,600.0\nEfficiency Score: 100/100
+DESCRIPTION:Discuss and align on details regarding Customer Analytics Dashboard - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹1\,600.0\nEfficiency Score: 100/100
+LOCATION:Google Meet / Virtual
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HR Automation Platform - Status Update
-DTSTART:20260913T090000Z
-DTEND:20260913T103000Z
-DESCRIPTION:Discuss and align on details regarding HR Automation Platform 
- - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribut
- ion]\nCalculated Cost: ₹6\,600.0\nEfficiency Score: 65/100
+SUMMARY:Mobile Banking App - Sprint Planning
+DTSTART:20260621T130000Z
+DTEND:20260621T143000Z
+DESCRIPTION:Discuss and align on details regarding Mobile Banking App - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹6\,600.0\nEfficiency Score: 65/100
+LOCATION:Google Meet / Virtual
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mobile Banking App - Status Update
-DTSTART:20260917T100000Z
-DTEND:20260917T110000Z
-DESCRIPTION:Discuss and align on details regarding Mobile Banking App - St
- atus Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]
- \nCalculated Cost: ₹4\,400.0\nEfficiency Score: 85/100
+SUMMARY:AI Cost Intelligence Engine - Status Update
+DTSTART:20260905T150000Z
+DTEND:20260905T153000Z
+DESCRIPTION:Discuss and align on details regarding AI Cost Intelligence Engine - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹2\,050.0\nEfficiency Score: 95/100
+LOCATION:Google Meet / Virtual
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Cloud Migration Initiative - Status Update
-DTSTART:20260921T110000Z
-DTEND:20260921T113000Z
-DESCRIPTION:Discuss and align on details regarding Cloud Migration Initiat
- ive - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attr
- ibution]\nCalculated Cost: ₹1\,050.0\nEfficiency Score: 100/100
+SUMMARY:Cloud Migration Initiative - Sprint Planning
+DTSTART:20260823T100000Z
+DTEND:20260823T110000Z
+DESCRIPTION:Discuss and align on details regarding Cloud Migration Initiative - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹4\,800.0\nEfficiency Score: 85/100
+LOCATION:Google Meet / Virtual
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sales Forecasting Engine - Status Update
-DTSTART:20260918T120000Z
-DTEND:20260918T130000Z
-DESCRIPTION:Discuss and align on details regarding Sales Forecasting Engin
- e - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attrib
- ution]\nCalculated Cost: ₹1\,300.0\nEfficiency Score: 100/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Website Revamp - Status Update
-DTSTART:20260922T130000Z
-DTEND:20260922T140000Z
-DESCRIPTION:Discuss and align on details regarding Website Revamp - Status
-  Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCa
- lculated Cost: ₹1\,600.0\nEfficiency Score: 100/100
+SUMMARY:HR Automation Platform - Sprint Planning
+DTSTART:20260815T160000Z
+DTEND:20260815T163000Z
+DESCRIPTION:Discuss and align on details regarding HR Automation Platform - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹2\,250.0\nEfficiency Score: 95/100
+LOCATION:Google Meet / Virtual
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Recruitment Optimization - Status Update
 DTSTART:20260926T140000Z
 DTEND:20260926T153000Z
-DESCRIPTION:Discuss and align on details regarding Recruitment Optimizatio
- n - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attrib
- ution]\nCalculated Cost: ₹4\,050.0\nEfficiency Score: 80/100
+DESCRIPTION:Discuss and align on details regarding Recruitment Optimization - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹4\,050.0\nEfficiency Score: 80/100
+LOCATION:Google Meet / Virtual
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Internal Training Program - Status Update
-DTSTART:20260930T150000Z
-DTEND:20260930T153000Z
-DESCRIPTION:Discuss and align on details regarding Internal Training Progr
- am - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attri
- bution]\nCalculated Cost: ₹1\,800.0\nEfficiency Score: 95/100
+SUMMARY:Internal Training Program - Sprint Planning
+DTSTART:20260806T120000Z
+DTEND:20260806T133000Z
+DESCRIPTION:Discuss and align on details regarding Internal Training Program - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹7\,350.0\nEfficiency Score: 65/100
+LOCATION:Google Meet / Virtual
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Data Warehouse Upgrade - Status Update
-DTSTART:20261004T160000Z
-DTEND:20261004T163000Z
-DESCRIPTION:Discuss and align on details regarding Data Warehouse Upgrade 
- - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribut
- ion]\nCalculated Cost: ₹900.0\nEfficiency Score: 100/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AI Cost Intelligence Engine - Status Update
-DTSTART:20261008T090000Z
-DTEND:20261008T103000Z
-DESCRIPTION:Discuss and align on details regarding AI Cost Intelligence En
- gine - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Att
- ribution]\nCalculated Cost: ₹4\,200.0\nEfficiency Score: 80/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Weekly Sync
-DTSTART:20261012T100000Z
-DTEND:20261012T103000Z
-DESCRIPTION:Discuss and align on details regarding Weekly Sync. Set action
- s and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹1
- \,200.0\nEfficiency Score: 100/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:General Discussion
-DTSTART:20261009T110000Z
-DTEND:20261009T113000Z
-DESCRIPTION:Discuss and align on details regarding General Discussion. Set
-  actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cos
- t: ₹900.0\nEfficiency Score: 100/100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Project Review
-DTSTART:20261013T120000Z
-DTEND:20261013T133000Z
-DESCRIPTION:Discuss and align on details regarding Project Review. Set act
- ions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: 
- ₹3\,600.0\nEfficiency Score: 80/100
+SUMMARY:Data Warehouse Upgrade - Sprint Planning
+DTSTART:20260708T110000Z
+DTEND:20260708T123000Z
+DESCRIPTION:Discuss and align on details regarding Data Warehouse Upgrade - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹6\,900.0\nEfficiency Score: 65/100
+LOCATION:Google Meet / Virtual
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Team Alignment
 DTSTART:20261017T130000Z
 DTEND:20261017T133000Z
-DESCRIPTION:Discuss and align on details regarding Team Alignment. Set act
- ions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: 
- ₹1\,400.0\nEfficiency Score: 100/100
+DESCRIPTION:Discuss and align on details regarding Team Alignment. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹1\,400.0\nEfficiency Score: 100/100
+LOCATION:Google Meet / Virtual
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Planning Session
-DTSTART:20261021T140000Z
-DTEND:20261021T153000Z
-DESCRIPTION:Discuss and align on details regarding Planning Session. Set a
- ctions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost:
-  ₹7\,650.0\nEfficiency Score: 65/100
+SUMMARY:Data Warehouse Upgrade - Sprint Planning
+DTSTART:20260810T130000Z
+DTEND:20260810T143000Z
+DESCRIPTION:Discuss and align on details regarding Data Warehouse Upgrade - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹3\,900.0\nEfficiency Score: 80/100
+LOCATION:Google Meet / Virtual
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🚀 [Google-Invite] Join us for CS Instrument Jam | May 24th\, 20
- 26
+SUMMARY:Internal Training Program - Status Update
+DTSTART:20260930T150000Z
+DTEND:20260930T153000Z
+DESCRIPTION:Discuss and align on details regarding Internal Training Program - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹1\,800.0\nEfficiency Score: 95/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Data Warehouse Upgrade - Status Update
+DTSTART:20260901T140000Z
+DTEND:20260901T143000Z
+DESCRIPTION:Discuss and align on details regarding Data Warehouse Upgrade - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹1\,850.0\nEfficiency Score: 95/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Website Revamp - Status Update
+DTSTART:20260827T110000Z
+DTEND:20260827T113000Z
+DESCRIPTION:Discuss and align on details regarding Website Revamp - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹2\,400.0\nEfficiency Score: 95/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mobile Banking App - Status Update
+DTSTART:20260917T100000Z
+DTEND:20260917T110000Z
+DESCRIPTION:Discuss and align on details regarding Mobile Banking App - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹4\,400.0\nEfficiency Score: 85/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🚀 [Google-Invite] Join us for CS Instrument Jam | May 24th\, 2026
 DTSTART:20260524T070000Z
 DTEND:20260524T083000Z
-DESCRIPTION:<p>Hello\,</p><p>Hope you are well! Crowdsource by Google invi
- tes you to be a part of the launch of <b>CS Instrument Jam</b>\, designed 
- for STEM students to help Google AI master visual instrument reading and b
- etter understand physical\, real-world tools through your imagery.</p><p><
- b>Action Required:</b></p><ul><li><p><b>Prepare your Workspace:</b> Plan t
- o attend from a location with access to instruments that require manual re
- ading (like wall clocks\, measuring cups\, weighing scales\, or thermomete
- rs) that you can photograph.<i> Important: You must be able to photograph 
- these instruments while they are being used\, and the readings must be cle
- ar enough to be easily legible.</i></p></li><li><p><b>Tech Setup:</b> Ensu
- re you have the <a href="https://play.google.com/store/apps/details?id=com
- .google.android.apps.village.boond&pcampaignid=web_share" target="_blank">
- <u>Crowdsource App</u></a> ready on your Android phone\, a clean camera le
- ns\, and a full battery. You will be submitting live during the session!</
- p></li><li><p><b>RSVP:</b> Please respond to <u>this invite</u> to confirm
-  your spot in this high-energy event.</p></li></ul><p><b>Why Participate:<
- /b> While AI is highly advanced\, it still struggles with reading everyday
-  instruments like analog clocks. By participating\, you’ll help AI maste
- r these real-world tools and significantly improve its visual intelligence
- . </p><p>This time\, you will be competing with different colleges (all s
- tudents from one college will form a single team). At the end of the campa
- ign\, we will crown the top college\, and the winning team will receive ex
- clusive Crowdsource Swag Kits! 🏆</p><p>We have structured this 90-minut
- e session to include a team strategy phase\, a live capture sprint\, and a
-  community showcase. We look forward to seeing the unique perspectives you
-  bring to CS Instrument Jam.</p><p>Please RSVP on the calendar invite to c
- onfirm your participation. We are excited to host you!</p><p>Regards\,<br>
- Team Crowdsource</p>\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: 
- ₹6\,000.0\nEfficiency Score: 65/100
+DESCRIPTION:<p>Hello\,</p><p>Hope you are well! Crowdsource by Google invites you to be a part of the launch of <b>CS Instrument Jam</b>\, designed for STEM students to help Google AI master visual instrument reading and better understand physical\, real-world tools through your imagery.</p><p><b>Action Required:</b></p><ul><li><p><b>Prepare your Workspace:</b> Plan to attend from a location with access to instruments that require manual reading (like wall clocks\, measuring cups\, weighing scales\, or thermometers) that you can photograph.<i> Important: You must be able to photograph these instruments while they are being used\, and the readings must be clear enough to be easily legible.</i></p></li><li><p><b>Tech Setup:</b> Ensure you have the <a href="https://play.google.com/store/apps/details?id=com.google.android.apps.village.boond&pcampaignid=web_share" target="_blank"><u>Crowdsource App</u></a> ready on your Android phone\, a clean camera lens\, and a full battery. You will be submitting live during the session!</p></li><li><p><b>RSVP:</b> Please respond to <u>this invite</u> to confirm your spot in this high-energy event.</p></li></ul><p><b>Why Participate:</b> While AI is highly advanced\, it still struggles with reading everyday instruments like analog clocks. By participating\, you’ll help AI master these real-world tools and significantly improve its visual intelligence. </p><p>This time\, you will be competing with different colleges (all students from one college will form a single team). At the end of the campaign\, we will crown the top college\, and the winning team will receive exclusive Crowdsource Swag Kits! 🏆</p><p>We have structured this 90-minute session to include a team strategy phase\, a live capture sprint\, and a community showcase. We look forward to seeing the unique perspectives you bring to CS Instrument Jam.</p><p>Please RSVP on the calendar invite to confirm your participation. We are excited to host you!</p><p>Regards\,<br>Team Crowdsource</p>\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹6\,000.0\nEfficiency Score: 65/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Customer Analytics Dashboard - Sprint Planning
+DTSTART:20260613T110000Z
+DTEND:20260613T123000Z
+DESCRIPTION:Discuss and align on details regarding Customer Analytics Dashboard - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹7\,200.0\nEfficiency Score: 65/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Data Warehouse Upgrade - Status Update
+DTSTART:20261004T160000Z
+DTEND:20261004T163000Z
+DESCRIPTION:Discuss and align on details regarding Data Warehouse Upgrade - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹900.0\nEfficiency Score: 100/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Recruitment Optimization - Sprint Planning
+DTSTART:20260630T090000Z
+DTEND:20260630T093000Z
+DESCRIPTION:Discuss and align on details regarding Recruitment Optimization - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹2\,300.0\nEfficiency Score: 95/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AI Cost Intelligence Engine - Sprint Planning
+DTSTART:20260609T100000Z
+DTEND:20260609T110000Z
+DESCRIPTION:Discuss and align on details regarding AI Cost Intelligence Engine - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹4\,000.0\nEfficiency Score: 85/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AI Cost Intelligence Engine - Sprint Planning
+DTSTART:20260712T120000Z
+DTEND:20260712T133000Z
+DESCRIPTION:Discuss and align on details regarding AI Cost Intelligence Engine - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹6\,300.0\nEfficiency Score: 65/100
+LOCATION:Google Meet / Virtual
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Meeting at Rosa
 DTSTART:20260627T033000Z
 DTEND:20260627T043000Z
-DESCRIPTION:\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹4\,00
- 0.0\nEfficiency Score: 85/100
+DESCRIPTION:\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹4\,000.0\nEfficiency Score: 85/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Website Revamp - Status Update
+DTSTART:20260922T130000Z
+DTEND:20260922T140000Z
+DESCRIPTION:Discuss and align on details regarding Website Revamp - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹1\,600.0\nEfficiency Score: 100/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Internal Training Program - Sprint Planning
+DTSTART:20260704T100000Z
+DTEND:20260704T103000Z
+DESCRIPTION:Discuss and align on details regarding Internal Training Program - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹1\,400.0\nEfficiency Score: 95/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AI Cost Intelligence Engine - Status Update
+DTSTART:20261008T090000Z
+DTEND:20261008T103000Z
+DESCRIPTION:Discuss and align on details regarding AI Cost Intelligence Engine - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹4\,200.0\nEfficiency Score: 80/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AI Cost Intelligence Engine - Sprint Planning
+DTSTART:20260807T140000Z
+DTEND:20260807T150000Z
+DESCRIPTION:Discuss and align on details regarding AI Cost Intelligence Engine - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹3\,500.0\nEfficiency Score: 90/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cloud Migration Initiative - Sprint Planning
+DTSTART:20260625T140000Z
+DTEND:20260625T143000Z
+DESCRIPTION:Discuss and align on details regarding Cloud Migration Initiative - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹1\,150.0\nEfficiency Score: 100/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cloud Migration Initiative - Status Update
+DTSTART:20260921T110000Z
+DTEND:20260921T113000Z
+DESCRIPTION:Discuss and align on details regarding Cloud Migration Initiative - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹1\,050.0\nEfficiency Score: 100/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Recruitment Optimization - Sprint Planning
+DTSTART:20260802T110000Z
+DTEND:20260802T113000Z
+DESCRIPTION:Discuss and align on details regarding Recruitment Optimization - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹2\,050.0\nEfficiency Score: 95/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Website Revamp - Sprint Planning
+DTSTART:20260729T100000Z
+DTEND:20260729T110000Z
+DESCRIPTION:Discuss and align on details regarding Website Revamp - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹3\,500.0\nEfficiency Score: 85/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sales Forecasting Engine - Sprint Planning
+DTSTART:20260629T150000Z
+DTEND:20260629T153000Z
+DESCRIPTION:Discuss and align on details regarding Sales Forecasting Engine - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹1\,500.0\nEfficiency Score: 100/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Project Review
+DTSTART:20261013T120000Z
+DTEND:20261013T133000Z
+DESCRIPTION:Discuss and align on details regarding Project Review. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹3\,600.0\nEfficiency Score: 80/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sales Forecasting Engine - Sprint Planning
+DTSTART:20260725T090000Z
+DTEND:20260725T103000Z
+DESCRIPTION:Discuss and align on details regarding Sales Forecasting Engine - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹6\,300.0\nEfficiency Score: 65/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cloud Migration Initiative - Sprint Planning
+DTSTART:20260721T160000Z
+DTEND:20260721T173000Z
+DESCRIPTION:Discuss and align on details regarding Cloud Migration Initiative - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹6\,300.0\nEfficiency Score: 65/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mobile Banking App - Sprint Planning
+DTSTART:20260717T150000Z
+DTEND:20260717T163000Z
+DESCRIPTION:Discuss and align on details regarding Mobile Banking App - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹2\,700.0\nEfficiency Score: 80/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Customer Analytics Dashboard - Sprint Planning
+DTSTART:20260716T130000Z
+DTEND:20260716T133000Z
+DESCRIPTION:Discuss and align on details regarding Customer Analytics Dashboard - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹950.0\nEfficiency Score: 100/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mobile Banking App - Sprint Planning
+DTSTART:20260819T090000Z
+DTEND:20260819T100000Z
+DESCRIPTION:Discuss and align on details regarding Mobile Banking App - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹2\,600.0\nEfficiency Score: 90/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HR Automation Platform - Status Update
+DTSTART:20260913T090000Z
+DTEND:20260913T103000Z
+DESCRIPTION:Discuss and align on details regarding HR Automation Platform - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹6\,600.0\nEfficiency Score: 65/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Recruitment Optimization - Status Update
+DTSTART:20260831T120000Z
+DTEND:20260831T130000Z
+DESCRIPTION:Discuss and align on details regarding Recruitment Optimization - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹2\,400.0\nEfficiency Score: 100/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:General Discussion
+DTSTART:20261009T110000Z
+DTEND:20261009T113000Z
+DESCRIPTION:Discuss and align on details regarding General Discussion. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹900.0\nEfficiency Score: 100/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Website Revamp - Sprint Planning
+DTSTART:20260626T160000Z
+DTEND:20260626T170000Z
+DESCRIPTION:Discuss and align on details regarding Website Revamp - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹4\,200.0\nEfficiency Score: 85/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Customer Analytics Dashboard - Sprint Planning
+DTSTART:20260811T150000Z
+DTEND:20260811T153000Z
+DESCRIPTION:Discuss and align on details regarding Customer Analytics Dashboard - Sprint Planning. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹1\,250.0\nEfficiency Score: 100/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Planning Session
+DTSTART:20261021T140000Z
+DTEND:20261021T153000Z
+DESCRIPTION:Discuss and align on details regarding Planning Session. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹7\,650.0\nEfficiency Score: 65/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sales Forecasting Engine - Status Update
+DTSTART:20260918T120000Z
+DTEND:20260918T130000Z
+DESCRIPTION:Discuss and align on details regarding Sales Forecasting Engine - Status Update. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹1\,300.0\nEfficiency Score: 100/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weekly Sync
+DTSTART:20261012T100000Z
+DTEND:20261012T103000Z
+DESCRIPTION:Discuss and align on details regarding Weekly Sync. Set actions and deadlines.\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹1\,200.0\nEfficiency Score: 100/100
+LOCATION:Google Meet / Virtual
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Assam
 DTSTART:20260630T093000Z
 DTEND:20260630T103000Z
-DESCRIPTION:\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹4\,00
- 0.0\nEfficiency Score: 85/100
+DESCRIPTION:\n\n[CostIntel AI Cost Attribution]\nCalculated Cost: ₹4\,000.0\nEfficiency Score: 85/100
+LOCATION:Google Meet / Virtual
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NVIDIA Nemotron Integration Review
+DTSTART:20260621T100000Z
+DTEND:20260621T110000Z
+DESCRIPTION:Demonstrate streaming reasoning chunks and ZSET reminder synchronization over WebSockets.
+LOCATION:Local Host Workspace
 END:VEVENT
 END:VCALENDAR
